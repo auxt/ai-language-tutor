@@ -1,2 +1,6 @@
 __pycache__/
 .DS_Store
+
+# iCloud Drive conflict copies ("name 2.mp3", ".gitignore 2")
+* [0-9]
+* [0-9].*

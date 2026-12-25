@@ -18,6 +18,8 @@ import de from './lang/de.js';
 import fr from './lang/fr.js';
 import ar from './lang/ar.js';
 import ru from './lang/ru.js';
+import en from './lang/en.js';
+import it from './lang/it.js';
 
 export const TOPICS = [
   { id: 'basics', sk: 'Pozdravy a základy' },
@@ -43,7 +45,7 @@ export const TOPICS = [
   { id: 'quotes', sk: 'Slávne vety z filmov a seriálov' },
 ];
 
-export const LANGS = [es, de, fr, ar, ru];
+export const LANGS = [es, de, fr, ar, ru, en, it];
 // Topic names for the extra topics and the word list live next to them (generated blocks).
 for (const L of LANGS) Object.assign(L.topics, L.extraTopics || {}, L.wordsTopic ? { words: L.wordsTopic } : {});
 

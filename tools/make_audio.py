@@ -31,6 +31,8 @@ VOICES = {
     'fr-FR': {'denise': 'fr-FR-DeniseNeural', 'henri': 'fr-FR-HenriNeural', 'vivienne': 'fr-FR-VivienneMultilingualNeural'},
     'ar-AE': {'fatima': 'ar-AE-FatimaNeural', 'hamdan': 'ar-AE-HamdanNeural', 'zariyah': 'ar-SA-ZariyahNeural'},
     'ru-RU': {'svetlana': 'ru-RU-SvetlanaNeural', 'dmitry': 'ru-RU-DmitryNeural'},
+    'en-GB': {'hollie': 'en-GB-HollieNeural', 'oliver': 'en-GB-OliverNeural'},
+    'it-IT': {'isabella': 'it-IT-IsabellaNeural', 'diego': 'it-IT-DiegoNeural'},
     'ar-EG': {'salma': 'ar-EG-SalmaNeural', 'shakir': 'ar-EG-ShakirNeural'},
     'sk-SK': {'viktoria': 'sk-SK-ViktoriaNeural'},
 }

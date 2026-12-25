@@ -1,0 +1,3003 @@
+# English (British): the 3,000 most frequent words in film and TV subtitles (FrequencyWords, OpenSubtitles 2018, CC BY-SA 4.0),
+# lemmatised and cleaned by hand (names, interjections, swearing removed), British spelling, everyday words added at the end.
+# Format: word | Slovak meaning | note
+I | ja
+you | ty | aj: vy
+be | byť
+the | ten / tá / to | určitý člen
+to | k | aj: do; častica pri neurčitku
+a / an | jeden / jedna | neurčitý člen
+it | to
+do | robiť | aj: pomocné sloveso
+that | tamten | aj: že
+and | a
+of | z | vyjadruje druhý pád: a cup of tea
+we | my
+he | on
+in | v
+have | mať
+what | čo
+this | tento
+get | dostať | aj: zohnať, stať sa
+for | pre
+my | môj
+on | na
+go | ísť
+your | tvoj | aj: váš
+they | oni
+know | vedieť | aj: poznať
+no | nie
+not | nie | zápor: I'm not
+can | môcť | aj: vedieť
+with | s
+but | ale
+all | všetci | aj: všetko
+so | tak
+just | len | aj: práve
+there | tam
+here | tu
+come | prísť
+like | mať rád | aj: ako (like this)
+she | ona
+if | ak
+right | správny | aj: vpravo
+good | dobrý
+want | chcieť
+out | von
+about | o | aj: asi
+see | vidieť
+up | hore
+at | pri | aj: o (at five)
+say | povedať
+one | jeden
+now | teraz
+will | budúci čas | pomocné sloveso: I will go
+well | dobre | aj: nuž
+her | jej | aj: ju
+how | ako
+look | pozerať sa | aj: vyzerať
+take | vziať
+think | myslieť
+tell | povedať | povedať niekomu
+as | ako
+let | nechať
+make | urobiť | aj: vyrobiť
+who | kto
+why | prečo
+from | z | odkiaľ: from Slovakia
+his | jeho
+yes | áno
+time | čas | aj: raz (three times)
+when | kedy | aj: keď
+man | muž
+back | späť | aj: chrbát
+could | mohol by
+would | by | podmieňovací spôsob: I would like
+where | kde
+then | potom
+or | alebo
+need | potrebovať
+give | dať
+thing | vec
+our | náš
+really | naozaj
+some | niektorý | aj: trochu
+by | pri | aj: (kým) do; by bus = autobusom
+way | cesta | aj: spôsob
+something | niečo
+too | príliš | aj: tiež
+more | viac
+talk | rozprávať sa
+love | láska | aj: milovať
+find | nájsť
+call | volať | aj: telefonát
+down | dole
+work | pracovať | aj: práca
+very | veľmi
+never | nikdy
+mean | znamenať | aj: myslieť (to vážne)
+people | ľudia
+only | iba
+over | nad | aj: skončený
+because | pretože
+guy | chlap | hovorovo
+day | deň
+little | malý | aj: trochu
+please | prosím
+should | mal by
+sorry | prepáč
+off | preč | aj: vypnutý
+try | skúsiť
+thank | ďakovať | thank you = ďakujem
+any | nejaký | aj: akýkoľvek
+help | pomoc | aj: pomôcť
+two | dva
+wait | čakať
+even | dokonca
+happen | stať sa
+much | veľa
+sure | istý
+year | rok
+other | iný
+stop | zastaviť
+first | prvý
+into | do
+keep | nechať si | aj: stále niečo robiť
+ask | pýtať sa
+still | stále
+anything | čokoľvek
+kill | zabiť
+hear | počuť
+god | Boh
+leave | odísť | aj: nechať
+life | život
+nothing | nič
+sir | pane | oslovenie
+put | dať | položiť
+their | ich
+use | používať
+long | dlhý
+great | skvelý | aj: veľký
+again | znova
+maybe | možno
+must | musieť
+night | noc
+before | pred
+after | po
+home | domov
+away | preč
+girl | dievča
+than | než
+name | meno
+friend | priateľ
+last | posledný | aj: minulý
+everything | všetko
+new | nový
+start | začať
+always | vždy
+feel | cítiť
+place | miesto
+meet | stretnúť
+old | starý
+woman | žena
+money | peniaze
+around | okolo
+stay | zostať
+show | ukázať | aj: predstavenie
+lot | veľa | a lot of
+kid | dieťa | hovorovo
+believe | veriť
+run | bežať
+big | veľký
+wrong | zlý | nesprávny
+bring | priniesť
+father | otec
+live | žiť | aj: bývať
+ever | niekedy
+move | pohnúť sa | aj: sťahovať sa
+boy | chlapec
+die | zomrieť
+listen | počúvať
+understand | rozumieť
+which | ktorý
+miss | zmeškať | aj: chýbať
+late | neskoro
+bad | zlý
+nice | pekný | aj: milý
+fine | v poriadku | aj: pokuta
+kind | láskavý | aj: druh
+house | dom
+hello | ahoj | aj: dobrý deň
+someone | niekto
+thanks | vďaka
+hand | ruka
+through | cez
+every | každý
+lose | stratiť | aj: prehrať
+remember | pamätať si
+course | kurz | of course = samozrejme
+mother | matka
+dad | otec | hovorovo
+turn | otočiť | aj: rad (my turn)
+left | ľavý | aj: vľavo
+world | svet
+enough | dosť
+own | vlastný
+care | starostlivosť | care about = záležať na
+may | smieť | aj: máj
+three | tri
+might | možno | might be = možno je
+today | dnes
+car | auto
+another | ďalší | aj: iný
+minute | minúta
+hold | držať
+same | rovnaký
+son | syn
+else | inak | someone else = niekto iný
+next | ďalší
+mind | myseľ | I don't mind = nevadí mi
+job | práca
+change | zmena | aj: zmeniť
+head | hlava
+dead | mŕtvy
+family | rodina
+open | otvoriť | aj: otvorený
+many | veľa
+worry | obávať sa
+baby | bábätko
+play | hrať
+room | izba
+mum | mama | americky: mom
+watch | pozerať | aj: hodinky
+child | dieťa | množné číslo: children
+speak | hovoriť
+morning | ráno
+hell | peklo
+together | spolu
+brother | brat
+yourself | sám | ty sám, seba
+pay | platiť
+eat | jesť
+end | koniec
+idea | nápad
+real | skutočný
+forget | zabudnúť
+problem | problém
+without | bez
+already | už
+hope | dúfať | aj: nádej
+door | dvere
+most | najviac
+send | poslať
+matter | záležitosť | it doesn't matter = to je jedno
+actually | vlastne
+seem | zdať sa
+hard | ťažký | aj: tvrdý
+happy | šťastný
+lie | klamať | aj: ležať
+both | obaja
+once | raz
+bit | kúsok | a bit = trochu
+laugh | smiať sa
+ready | pripravený
+guess | hádať
+pretty | pekný | aj: dosť (pretty good)
+face | tvár
+drink | piť | aj: nápoj
+hour | hodina
+word | slovo
+eye | oko
+such | taký
+also | tiež
+yet | ešte | not yet = ešte nie
+whole | celý
+while | zatiaľ čo | aj: chvíľa
+since | odkedy
+phone | telefón
+wife | manželka
+less | menej
+school | škola
+sleep | spať
+fight | bojovať | aj: bitka
+stand | stáť
+tomorrow | zajtra
+week | týždeň
+tonight | dnes večer
+everyone | všetci
+break | zlomiť | aj: prestávka
+walk | chodiť | aj: prechádzka
+marry | oženiť sa | aj: vydať sa
+second | druhý | aj: sekunda
+alone | sám
+myself | sám | ja sám, seba
+case | prípad
+check | skontrolovať
+soon | čoskoro
+close | zatvoriť | aj: blízko
+question | otázka
+heart | srdce
+few | málo | a few = niekoľko
+lady | dáma
+sound | zvuk | aj: znieť
+ago | pred | two years ago = pred dvoma rokmi
+excuse | ospravedlnenie | excuse me = prepáčte
+suppose | predpokladať
+anyone | ktokoľvek
+sit | sedieť
+until | až do
+become | stať sa
+doctor | lekár
+young | mladý
+fire | oheň | aj: požiar
+police | polícia
+part | časť
+business | podnikanie | aj: obchod
+true | pravdivý
+fall | padnúť | aj: jeseň (americky)
+plan | plán
+save | zachrániť | aj: ušetriť
+each | každý
+point | bod | aj: ukázať
+easy | ľahký
+deal | dohoda
+hit | udrieť
+hurt | zraniť | aj: bolieť
+music | hudba
+buy | kúpiť
+water | voda
+probably | pravdepodobne
+order | objednávka | aj: poradie
+month | mesiac
+beautiful | krásny
+stuff | veci | hovorovo
+read | čítať
+person | osoba
+story | príbeh
+body | telo
+death | smrť
+number | číslo
+drive | šoférovať
+pick | vybrať | pick up = vyzdvihnúť
+crazy | bláznivý
+write | písať
+game | hra
+exactly | presne
+under | pod
+everybody | všetci
+wish | priať si
+far | ďaleko
+shut | zavrieť
+chance | šanca
+party | večierok | aj: strana
+light | svetlo | aj: ľahký
+damn | prekliaty
+five | päť
+catch | chytiť
+whatever | čokoľvek
+answer | odpoveď | aj: odpovedať
+promise | sľúbiť | aj: sľub
+moment | chvíľa
+mine | môj | patriaci mne: it's mine
+interest | záujem
+inside | vnútri
+set | nastaviť | aj: súprava
+dear | drahý | v liste: milý
+different | iný | odlišný
+high | vysoký
+sister | sestra
+daughter | dcéra
+gun | zbraň
+somebody | niekto
+dream | sen | aj: snívať
+reason | dôvod
+side | strana
+afraid | vystrašený | I'm afraid = bojím sa
+rest | odpočinok | aj: zvyšok
+four | štyri
+quite | celkom
+book | kniha | aj: rezervovať
+anyway | každopádne
+shall | budúci čas | shall we? = čo keby sme
+shot | výstrel
+fun | zábava
+hate | nenávidieť
+against | proti
+feeling | pocit
+husband | manžel
+dog | pes
+cause | príčina | aj: spôsobiť
+important | dôležitý
+line | čiara | aj: rad
+trust | dôverovať
+cut | rezať
+wear | nosiť | oblečenie
+trouble | problémy
+power | moc | aj: elektrina
+clear | jasný
+nobody | nikto
+ring | zvoniť | aj: prsteň
+though | hoci
+learn | učiť sa
+throw | hodiť
+war | vojna
+between | medzi
+murder | vražda
+pass | prejsť | aj: podať
+city | mesto | veľké mesto
+truth | pravda
+sell | predať
+pull | ťahať
+shoot | strieľať
+blood | krv
+finish | dokončiť
+behind | za
+almost | takmer
+team | tím
+able | schopný | be able to = vedieť, môcť
+player | hráč
+couple | pár
+office | kancelária
+town | mesto | menšie mesto
+welcome | vitajte
+cool | chladný | hovorovo: super
+sign | podpísať | aj: značka
+touch | dotknúť sa
+free | voľný | aj: zadarmo
+spend | minúť | aj: tráviť (čas)
+scared | vystrašený
+fact | fakt
+yours | tvoj | patriaci tebe: it's yours
+dance | tancovať
+fast | rýchly
+hide | skryť
+drop | pustiť | aj: kvapka
+half | polovica
+bed | posteľ
+either | jeden z dvoch | not either = ani
+cry | plakať
+country | krajina | aj: vidiek
+win | vyhrať
+figure | postava | figure out = prísť na to
+front | predná časť | in front of = pred
+bye | ahoj | pri odchode
+honey | med | oslovenie: zlatko
+wonder | čudovať sa | I wonder = zaujímalo by ma
+return | vrátiť sa
+steal | ukradnúť
+stupid | hlúpy
+full | plný
+sort | druh | sort out = vyriešiť
+hurry | ponáhľať sa
+news | správy | novinky
+food | jedlo
+date | dátum | aj: rande
+follow | nasledovať
+decide | rozhodnúť sa
+early | skoro
+lord | pán | the Lord = Pán Boh
+picture | obrázok | aj: fotka
+black | čierny
+sometimes | niekedy
+hot | horúci
+along | pozdĺž
+small | malý
+foot | noha | chodidlo; množné číslo: feet
+expect | očakávať
+outside | vonku
+king | kráľ
+funny | vtipný
+stick | palica | aj: prilepiť
+captain | kapitán
+hang | visieť | aj: zavesiť
+human | ľudský | aj: človek
+safe | bezpečný | aj: trezor
+six | šesť
+street | ulica
+train | vlak | aj: trénovať
+alive | živý
+lead | viesť
+parent | rodič
+boss | šéf
+control | kontrola | aj: ovládať
+blow | fúkať
+dinner | večera
+ahead | vpredu
+surprise | prekvapenie
+state | štát | aj: stav
+company | firma | aj: spoločnosť
+force | sila | aj: prinútiť
+step | krok
+fly | letieť | aj: mucha
+white | biely
+report | správa | aj: nahlásiť
+clean | čistý | aj: upratať
+million | milión
+land | krajina | aj: pristáť
+piece | kus
+scream | kričať
+gentleman | pán | gentleman
+perfect | dokonalý
+record | nahrávka | aj: nahrať
+beat | poraziť | aj: biť
+continue | pokračovať
+anybody | ktokoľvek
+secret | tajomstvo
+top | vrch
+kiss | bozk | aj: pobozkať
+special | špeciálny
+attack | útok
+himself | sám | on sám, seba
+uncle | strýko
+sick | chorý
+poor | chudobný | aj: úbohý
+perhaps | možno
+wake | zobudiť sa | wake up
+serious | vážny
+voice | hlas
+sense | zmysel
+red | červený
+song | pieseň
+explain | vysvetliť
+earth | zem
+past | minulosť
+mistake | chyba
+possible | možný
+strong | silný
+arm | ruka | paža
+hair | vlasy
+cop | policajt | hovorovo
+tired | unavený
+teach | učiť | niekoho
+master | majster | aj: pán
+sweet | sladký
+ride | jazdiť | aj: jazda
+hospital | nemocnica
+ten | desať
+cover | zakryť | aj: obal
+glad | rád | I'm glad = som rád
+film | film | americky: movie
+agree | súhlasiť
+bet | staviť sa
+test | test
+air | vzduch
+cold | studený | aj: nádcha
+offer | ponuka | aj: ponúknuť
+charge | poplatok | aj: nabiť
+grow | rásť
+luck | šťastie | good luck = veľa šťastia
+star | hviezda
+cheer | povzbudzovať | cheers = na zdravie
+key | kľúč
+finally | konečne
+begin | začať
+carry | niesť
+paper | papier
+officer | dôstojník | aj: policajt
+act | konať | aj: hrať (divadlo)
+dress | šaty | aj: obliecť sa
+evening | večer
+strange | zvláštny
+ship | loď
+allow | dovoliť
+sex | sex
+road | cesta
+lucky | šťastný | mať šťastie
+letter | list | aj: písmeno
+rather | radšej | aj: dosť
+protect | chrániť
+join | pridať sa
+sing | spievať
+ball | lopta
+quiet | tichý
+age | vek
+law | zákon
+count | počítať
+somewhere | niekde
+enjoy | užívať si
+knock | klopať
+coffee | káva
+fool | blázon | hlupák
+choose | vybrať si
+horse | kôň
+lock | zamknúť | aj: zámka
+bag | taška
+calm | pokojný
+careful | opatrný
+rock | skala
+fault | vina
+mark | značka | aj: známka
+rule | pravidlo
+park | park | aj: parkovať
+realise | uvedomiť si | americky: realize
+future | budúcnosť
+quick | rýchly
+straight | rovný | aj: rovno
+class | trieda | aj: hodina (vyučovacia)
+choice | voľba
+mad | šialený | aj: nahnevaný
+arrest | zatknúť
+card | karta
+imagine | predstaviť si
+joke | vtip
+system | systém
+wonderful | nádherný
+push | tlačiť
+absolutely | absolútne
+drug | droga | aj: liek
+present | darček | aj: prítomný
+smell | vôňa | aj: voňať
+yesterday | včera
+building | budova
+box | krabica
+mess | neporiadok
+president | prezident
+darling | miláčik
+share | zdieľať | aj: podiel
+reach | dosiahnuť
+burn | horieť | aj: spáliť
+leg | noha
+worth | hodnota | be worth = stáť za
+forgive | odpustiť
+pain | bolesť
+message | správa
+visit | navštíviť | aj: návšteva
+build | stavať
+weird | divný
+round | okrúhly | aj: kolo
+destroy | zničiť
+mouth | ústa
+notice | všimnúť si | aj: oznámenie
+wedding | svadba
+court | súd | aj: ihrisko (tenisové)
+none | žiadny
+amazing | úžasný
+general | všeobecný | aj: generál
+bill | účet | americky: check
+chief | šéf | aj: hlavný
+dark | tmavý
+station | stanica
+goodbye | dovidenia
+fear | strach
+near | blízko
+kick | kopnúť
+wall | stena
+brain | mozog
+arrive | prísť | doraziť
+handle | zvládnuť | aj: rukoväť
+shop | obchod | americky: store
+bar | bar
+seven | sedem
+prove | dokázať
+study | študovať
+busy | zaneprázdnený
+crime | zločin
+animal | zviera
+service | služba
+judge | sudca | aj: súdiť
+thousand | tisíc
+ground | zem | pôda
+mile | míľa
+group | skupina
+search | hľadať | aj: pátranie
+accept | prijať
+hotel | hotel
+deep | hlboký
+idiot | idiot
+short | krátky
+jump | skočiť
+table | stôl
+mate | kamoš | britsky hovorovo
+birthday | narodeniny
+during | počas
+weapon | zbraň
+camera | fotoaparát | aj: kamera
+swear | prisahať | aj: nadávať
+evidence | dôkaz
+club | klub
+honour | česť | americky: honor
+seat | sedadlo
+agent | agent
+tree | strom
+create | vytvoriť
+completely | úplne
+glass | sklo | aj: pohár
+security | bezpečnosť
+totally | úplne
+area | oblasť
+floor | podlaha | aj: poschodie
+treat | zaobchádzať | aj: pochúťka
+bank | banka
+TV | televízor
+born | narodený | be born = narodiť sa
+information | informácia
+situation | situácia
+instead | namiesto toho
+definitely | určite
+bear | medveď | aj: zniesť
+victim | obeť
+certainly | určite
+prepare | pripraviť
+smart | múdry
+consider | zvážiť
+Christmas | Vianoce
+boat | loď | čln
+raise | zdvihnúť
+unless | pokiaľ nie
+clothes | oblečenie
+respect | rešpekt
+escape | uniknúť
+window | okno
+cook | variť | aj: kuchár
+waste | plytvať | aj: odpad
+bother | obťažovať
+soul | duša
+history | história
+trip | výlet
+cell | cela | aj: bunka
+terrible | hrozný
+army | armáda
+low | nízky
+simple | jednoduchý
+hundred | sto
+relax | oddýchnuť si
+blue | modrý
+except | okrem
+detective | detektív
+broke | bez peňazí | hovorovo
+lovely | milý | krásny
+seriously | vážne
+forever | navždy
+entire | celý
+space | priestor | aj: vesmír
+list | zoznam
+mention | spomenúť
+track | stopa | aj: koľaj
+across | cez | na druhú stranu
+patient | pacient | aj: trpezlivý
+marriage | manželstvo
+fair | spravodlivý
+single | jediný | aj: slobodný
+experience | skúsenosť
+bird | vták
+middle | stred
+rich | bohatý
+accident | nehoda
+roll | kotúľať | aj: rožok
+involve | zahŕňať | zapojiť
+scene | scéna
+sun | slnko
+machine | stroj
+anywhere | kdekoľvek
+dangerous | nebezpečný
+attention | pozornosť
+dare | odvážiť sa
+sea | more
+contact | kontakt
+killer | vrah
+grab | chytiť
+witness | svedok
+relationship | vzťah
+radio | rádio
+decision | rozhodnutie
+fish | ryba
+lunch | obed
+field | pole
+smile | úsmev | aj: usmievať sa
+peace | mier | aj: pokoj
+cat | mačka
+government | vláda
+art | umenie
+gift | dar
+normal | normálny
+aunt | teta
+tough | tvrdý | ťažký
+enemy | nepriateľ
+memory | pamäť | aj: spomienka
+concern | obava
+teacher | učiteľ
+lawyer | právnik
+guard | stráž
+position | pozícia
+match | zápas | aj: zápalka
+prison | väzenie
+partner | partner
+major | hlavný | aj: major
+belong | patriť
+invite | pozvať
+gold | zlato
+paint | farba | aj: maľovať
+soldier | vojak
+quickly | rýchlo
+doubt | pochybnosť
+student | študent
+eight | osem
+store | obchod | aj: uskladniť
+tear | slza | aj: roztrhnúť
+girlfriend | priateľka
+shoe | topánka
+board | doska | aj: nastúpiť
+certain | istý
+form | formulár | aj: tvar
+ruin | zničiť
+afternoon | popoludnie
+personal | osobný
+forward | dopredu
+difficult | ťažký | náročný
+proud | hrdý
+ice | ľad
+shout | kričať
+church | kostol
+tea | čaj
+slow | pomalý
+deserve | zaslúžiť si
+whether | či
+support | podpora | aj: podporiť
+public | verejný
+base | základňa
+race | preteky | aj: rasa
+fix | opraviť
+angry | nahnevaný
+file | súbor
+sad | smutný
+suit | oblek | aj: hodiť sa
+owe | dlžiť
+risk | riziko
+tie | kravata | aj: zviazať
+drunk | opitý
+spot | miesto | aj: škvrna
+note | poznámka
+taste | chuť | aj: chutiť
+suspect | podozrivý
+queen | kráľovná
+plane | lietadlo
+sake | kvôli | for God's sake = preboha
+island | ostrov
+suffer | trpieť
+flower | kvet
+quit | skončiť | prestať
+appreciate | oceniť
+type | typ
+dollar | dolár
+upset | rozrušený
+blame | obviňovať
+travel | cestovať
+screw | skrutka
+pop | prasknúť | aj: populárna hudba
+wind | vietor
+boyfriend | priateľ | chlapec, s ktorým chodím
+fill | naplniť
+within | v rámci | do (within a week)
+beg | prosiť
+pleasure | potešenie
+vote | voliť | aj: hlas
+third | tretí
+lorry | nákladné auto | americky: truck
+honest | úprimný
+computer | počítač
+draw | kresliť
+fit | hodiť sa | aj: fit
+flat | byt | aj: plochý; americky: apartment
+often | často
+cross | prejsť | aj: kríž
+serve | slúžiť | aj: podávať
+photo | fotka
+fail | zlyhať
+action | akcia | čin
+English | anglický | aj: angličtina
+private | súkromný
+hungry | hladný
+heaven | nebo
+pack | baliť
+strike | štrajk | aj: udrieť
+college | vysoká škola
+disappear | zmiznúť
+press | stlačiť | aj: tlač
+beer | pivo
+difference | rozdiel
+client | klient
+cute | rozkošný
+village | dedina
+green | zelený
+planet | planéta
+bloody | krvavý | britsky hovorovo: prekliaty
+ticket | lístok
+finger | prst
+large | veľký
+admit | priznať
+appear | objaviť sa
+especially | najmä
+receive | dostať | prijať
+French | francúzsky
+hero | hrdina
+professor | profesor
+hole | diera
+impossible | nemožný
+obviously | očividne
+bell | zvon | zvonček
+neither | ani jeden
+enter | vstúpiť
+evil | zlo | aj: zlý
+besides | okrem toho
+issue | problém | aj: vydanie
+member | člen
+cost | stáť | o cene; aj: náklady
+address | adresa
+spirit | duch
+guest | hosť
+release | prepustiť | aj: vydať
+manage | zvládnuť | aj: riadiť
+stone | kameň
+rain | dážď | aj: pršať
+holy | svätý
+smoke | dym | aj: fajčiť
+wine | víno
+river | rieka
+cash | hotovosť
+huge | obrovský
+trick | trik
+beginning | začiatok
+congratulations | gratulujem
+bomb | bomba
+suggest | navrhnúť
+feed | kŕmiť
+bottle | fľaša
+price | cena
+survive | prežiť
+bus | autobus
+complete | úplný | aj: dokončiť
+south | juh
+battle | bitka
+mountain | hora
+wash | umyť
+level | úroveň
+whose | čí
+final | konečný | aj: finále
+duty | povinnosť
+chicken | kura | aj: kuracie mäso
+pretend | predstierať
+warm | teplý
+north | sever
+engine | motor
+crowd | dav
+favour | láskavosť | americky: favor
+settle | usadiť sa | aj: urovnať
+stage | pódium | aj: etapa
+ghost | duch | strašidlo
+exist | existovať
+summer | leto
+magic | kúzlo | aj: čarovný
+dirty | špinavý
+camp | tábor
+yell | kričať
+remind | pripomenúť
+immediately | okamžite
+fat | tučný | aj: tuk
+moon | mesiac | na oblohe
+upon | na
+director | riaditeľ | aj: režisér
+mission | misia
+block | blok | aj: zablokovať
+dig | kopať
+wound | rana
+suddenly | zrazu
+kitchen | kuchyňa
+usually | zvyčajne
+account | účet | bankový
+colour | farba | americky: color
+rid | get rid of = zbaviť sa
+result | výsledok
+grand | veľkolepý
+challenge | výzva
+video | video
+everywhere | všade
+practice | prax | aj: tréning
+ear | ucho
+gay | gej
+remain | zostať
+angel | anjel
+condition | stav | aj: podmienka
+conversation | rozhovor
+nervous | nervózny
+themselves | sami | oni sami, seba
+hire | najať | aj: požičať (auto)
+plant | rastlina | aj: zasadiť
+discuss | prediskutovať
+copy | kópia | aj: kopírovať
+leader | vodca | líder
+rose | ruža
+chase | naháňať
+gas | plyn
+egg | vajce
+bone | kosť
+band | skupina | hudobná
+wood | drevo | aj: les
+innocent | nevinný
+department | oddelenie
+double | dvojitý
+according to | podľa
+favourite | obľúbený | americky: favorite
+further | ďalej
+correct | správny
+trap | pasca
+otherwise | inak
+pray | modliť sa
+awesome | úžasný | hovorovo
+tape | páska
+monster | príšera
+prince | princ
+convince | presvedčiť
+pressure | tlak
+throat | hrdlo
+add | pridať
+nine | deväť
+bury | pochovať
+criminal | zločinec
+herself | sama | ona sama, seba
+ourselves | sami | my sami, seba
+nose | nos
+target | cieľ
+driver | vodič
+crash | havária
+corner | roh
+energy | energia
+guilty | vinný
+apart | od seba | oddelene
+bunch | kopa | a bunch of = kopa
+empty | prázdny
+writing | písanie
+danger | nebezpečenstvo
+commit | spáchať | aj: zaviazať sa
+west | západ
+flight | let
+hat | klobúk
+weekend | víkend
+include | zahŕňať
+knife | nôž
+detail | detail
+code | kód
+upstairs | hore | na poschodí
+shake | triasť | aj: potriasť
+twice | dvakrát
+heavy | ťažký | o váhe
+operation | operácia
+indeed | naozaj
+wild | divoký
+refuse | odmietnuť
+claim | tvrdiť | aj: nárok
+character | postava | aj: povaha
+opportunity | príležitosť
+load | náklad | aj: naložiť
+apologise | ospravedlniť sa | americky: apologize
+pregnant | tehotná
+recognise | spoznať | americky: recognize
+local | miestny
+fan | fanúšik | aj: ventilátor
+loud | hlasný
+discover | objaviť
+silly | hlúpy
+tooth | zub | množné číslo: teeth
+neck | krk
+fresh | čerstvý
+bathroom | kúpeľňa
+speed | rýchlosť
+breakfast | raňajky
+deliver | doručiť
+excited | nadšený
+blind | slepý
+above | nad
+focus | sústrediť sa
+assume | predpokladať
+however | však
+sky | obloha
+lift | výťah | aj: zdvihnúť; americky: elevator
+extra | navyše
+cheat | podvádzať
+restaurant | reštaurácia
+devil | diabol
+skin | koža
+cousin | bratranec | aj: sesternica
+unit | jednotka
+cup | šálka
+beach | pláž
+van | dodávka
+language | jazyk | reč
+hall | sála | aj: chodba
+introduce | predstaviť
+itself | samo | ono samo, seba
+divorce | rozvod
+beauty | krása
+shock | šok
+tight | tesný
+event | udalosť
+shame | hanba | what a shame = to je škoda
+following | nasledujúci
+cake | koláč | torta
+project | projekt
+bottom | spodok | dno
+damage | škoda | poškodenie
+bite | uhryznúť
+approach | priblížiť sa | aj: prístup
+sight | pohľad | aj: zrak
+interview | pohovor | aj: rozhovor
+nature | príroda
+apparently | zrejme
+coach | tréner | aj: diaľkový autobus
+view | výhľad | aj: názor
+pound | libra
+grace | pôvab | aj: milosť
+dry | suchý
+fake | falošný
+trial | súdny proces | aj: skúška
+nurse | zdravotná sestra
+post | pošta | aj: príspevok
+ridiculous | smiešny | absurdný
+simply | jednoducho
+breathe | dýchať
+rise | stúpať
+crack | prasklina
+sweetheart | zlatko
+medical | lekársky
+whom | koho | komu
+whoever | ktokoľvek
+famous | slávny
+nut | orech
+pig | prasa
+asleep | spiaci | fall asleep = zaspať
+common | bežný | aj: spoločný
+swim | plávať
+command | príkaz
+awful | strašný
+princess | princezná
+faith | viera
+due | splatný | due to = kvôli
+chair | stolička
+plenty | hojnosť | plenty of = veľa
+willing | ochotný
+trousers | nohavice | americky: pants
+model | model
+page | strana | v knihe
+excellent | výborný
+bless | požehnať
+responsible | zodpovedný
+justice | spravodlivosť
+military | vojenský
+main | hlavný
+hill | kopec
+German | nemecký | aj: nemčina
+request | žiadosť
+minister | minister
+bridge | most
+gate | brána
+remove | odstrániť
+necessary | nevyhnutný
+although | hoci
+rob | okradnúť
+breath | dych
+poison | jed
+lesson | lekcia
+market | trh
+career | kariéra
+emergency | núdzová situácia
+clearly | jasne
+crew | posádka
+shirt | košeľa
+artist | umelec
+size | veľkosť
+design | dizajn | aj: navrhnúť
+lover | milenec
+manager | manažér | vedúci
+depend | závisieť
+threaten | vyhrážať sa
+investigation | vyšetrovanie
+hearing | sluch | aj: pojednávanie
+national | národný
+several | niekoľko
+process | proces
+milk | mlieko
+grandma | babka
+east | východ
+celebrate | oslavovať
+pardon | prepáčte | aj: milosť; pardon? = prosím?
+advice | rada
+dump | vyhodiť | aj: smetisko
+noise | hluk
+term | výraz | aj: obdobie
+whisper | šepkať
+rush | ponáhľať sa
+nor | ani
+drag | ťahať
+centre | stred | aj: centrum; americky: center
+health | zdravie
+embarrassed | zahanbený
+wave | vlna | aj: mávať
+beyond | za | ďalej než
+grant | udeliť | aj: grant
+example | príklad
+hardly | sotva
+possibly | možno
+ought | mal by | ought to
+strength | sila
+somehow | nejako
+opinion | názor
+season | ročné obdobie | aj: sezóna
+female | ženský
+affair | aféra | aj: záležitosť
+freedom | sloboda
+meat | mäso
+powerful | mocný
+rent | nájom | aj: prenajať si
+century | storočie
+credit | úver | aj: kredit
+spread | šíriť
+super | super
+research | výskum
+warn | varovať
+programme | program | relácia; počítačový: program
+natural | prirodzený
+male | mužský
+plus | plus
+click | kliknúť
+shower | sprcha
+print | tlačiť
+odd | zvláštny | aj: nepárny
+signal | signál
+among | medzi | viacerými
+switch | vypínač | aj: prepnúť
+pocket | vrecko
+science | veda
+heat | teplo
+towards | smerom k
+slip | pošmyknúť sa
+garden | záhrada
+charm | šarm
+responsibility | zodpovednosť
+freeze | mrznúť
+avoid | vyhnúť sa
+alarm | poplach | aj: budík
+nearly | takmer
+solve | vyriešiť
+defence | obrana | americky: defense
+effect | účinok
+regret | ľutovať
+oil | olej
+horrible | hrozný
+spring | jar | aj: pružina
+purpose | účel
+hook | hák
+subject | predmet | aj: téma
+connect | spojiť
+brown | hnedý
+provide | poskytnúť
+fantastic | fantastický
+Sunday | nedeľa
+earn | zarobiť
+nonsense | nezmysel
+whistle | píšťalka | aj: pískať
+contract | zmluva
+original | pôvodný
+confused | zmätený
+weak | slabý
+audience | publikum
+prefer | uprednostniť | mať radšej
+incredible | neuveriteľný
+grandpa | dedko
+property | majetok | aj: nehnuteľnosť
+Chinese | čínsky | aj: čínština
+truly | skutočne
+honestly | úprimne
+image | obraz
+society | spoločnosť
+plate | tanier
+spare | náhradný | aj: ušetriť
+repeat | zopakovať
+text | text | aj: SMS
+perfectly | dokonale
+path | cestička
+onto | na | pohyb: onto the table
+cream | smotana | aj: krém
+owner | majiteľ
+connection | spojenie
+shape | tvar
+sport | šport
+separate | oddelený | aj: oddeliť
+bleed | krvácať
+customer | zákazník
+universe | vesmír
+bright | jasný | žiarivý
+birth | narodenie
+nowhere | nikde
+collect | zbierať
+demand | požadovať | aj: dopyt
+harm | ublížiť | aj: škoda
+storm | búrka
+theory | teória
+jealous | žiarlivý
+ugly | škaredý
+tip | sprepitné | aj: tip
+proof | dôkaz
+comfortable | pohodlný
+amount | množstvo
+pool | bazén
+farm | farma
+distance | vzdialenosť
+afford | dovoliť si | finančne
+total | celkový
+joy | radosť
+unfortunately | bohužiaľ
+trade | obchod | aj: obchodovať
+weight | váha
+speech | prejav | aj: reč
+brave | odvážny
+wing | krídlo
+seek | hľadať
+snow | sneh
+lay | položiť
+pair | pár
+usual | obvyklý
+attempt | pokus
+cigarette | cigareta
+aware | vedomý | be aware = byť si vedomý
+surely | určite
+style | štýl
+medicine | liek | aj: medicína
+confirm | potvrdiť
+score | skóre
+pill | tabletka
+bath | vaňa | aj: kúpeľ
+wheel | koleso
+climb | liezť
+France | Francúzsko
+surgery | operácia | aj: ambulancia lekára
+British | britský
+perform | vystupovať | aj: vykonať
+coat | kabát
+cheap | lacný
+direction | smer
+social | spoločenský | sociálny
+brilliant | vynikajúci | britsky hovorovo: super
+rip | roztrhnúť
+desire | túžba
+community | komunita
+Friday | piatok
+desk | písací stôl
+tiny | maličký
+access | prístup
+ours | náš | patriaci nám: it's ours
+Saturday | sobota
+arrange | zariadiť | dohodnúť
+spell | hláskovať | aj: kúzlo
+ancient | starobylý
+value | hodnota
+cough | kašeľ | aj: kašľať
+direct | priamy
+lake | jazero
+loss | strata
+chef | šéfkuchár
+stare | zízať
+March | marec
+England | Anglicko
+fancy | luxusný | britsky: mať chuť (fancy a coffee?)
+soft | mäkký
+meal | jedlo | chod
+priest | kňaz
+sacrifice | obeť | aj: obetovať
+forest | les
+lonely | osamelý
+statement | vyhlásenie | aj: výpoveď
+split | rozdeliť
+lately | v poslednom čase
+worker | pracovník
+lip | pera
+limit | limit | hranica
+tour | prehliadka | aj: turné
+whenever | kedykoľvek
+staff | zamestnanci | personál
+threat | hrozba
+bike | bicykel
+silence | ticho
+happiness | šťastie | pocit
+handsome | pekný | o mužovi
+mayor | starosta
+deny | poprieť
+site | miesto | aj: web
+require | vyžadovať
+supply | zásoba | aj: dodať
+knee | koleno
+official | úradný | aj: úradník
+trace | stopa
+struggle | zápasiť | aj: boj
+square | námestie | aj: štvorec
+weather | počasie
+nation | národ
+holiday | dovolenka | aj: sviatok; americky: vacation
+skill | zručnosť
+advance | pokrok | in advance = vopred
+loose | voľný | uvoľnený
+roof | strecha
+professional | profesionálny
+argue | hádať sa
+funeral | pohreb
+defend | brániť
+shine | svietiť
+source | zdroj
+neighbour | sused | americky: neighbor
+authority | autorita | úrad
+recently | nedávno
+clock | hodiny | na stene
+borrow | požičať si
+slowly | pomaly
+wet | mokrý
+Spanish | španielsky | aj: španielčina
+journey | cesta | výprava
+transfer | prevod | aj: presun
+ocean | oceán
+sugar | cukor
+map | mapa
+abandon | opustiť
+degree | stupeň | aj: titul (vysokoškolský)
+shoulder | rameno
+liar | klamár
+easily | ľahko
+rescue | zachrániť
+intend | mať v úmysle
+insane | šialený
+success | úspech
+tall | vysoký | o človeku
+actor | herec
+toilet | záchod
+giant | obor | aj: obrovský
+stomach | žalúdok | brucho
+reality | realita
+castle | hrad
+basically | v podstate
+chest | hruď
+winter | zima | ročné obdobie
+assistant | asistent
+tongue | jazyk | v ústach
+sentence | veta | aj: trest
+monkey | opica
+Russian | ruský | aj: ruština
+desert | púšť
+nail | necht | aj: klinec
+medium | stredný
+naked | nahý
+cure | liek | aj: vyliečiť
+schedule | rozvrh | harmonogram
+disgusting | odporný
+shadow | tieň
+telephone | telefón
+mood | nálada
+shift | zmena | v práci; aj: posunúť
+dish | jedlo | aj: misa
+wolf | vlk
+rough | drsný
+cow | krava
+bedroom | spálňa
+safety | bezpečnosť
+location | poloha
+cheese | syr
+disease | choroba
+hunt | loviť
+insist | trvať na
+circle | kruh
+secretary | sekretárka | aj: tajomník
+newspaper | noviny
+genius | génius
+football | futbal | americky: soccer
+inform | informovať
+miracle | zázrak
+object | predmet
+fortune | majetok | aj: osud
+disappointed | sklamaný
+complicated | komplikovaný
+Japanese | japonský | aj: japončina
+university | univerzita
+sudden | náhly
+period | obdobie | aj: bodka
+accuse | obviniť
+vehicle | vozidlo
+effort | úsilie
+bug | chrobák | aj: chyba v programe
+winner | víťaz
+ill | chorý
+option | možnosť
+chip | čip | chips = hranolky
+produce | vyrábať
+personally | osobne
+exciting | vzrušujúci
+bread | chlieb
+chain | reťaz
+disturb | rušiť
+wire | drôt
+permission | povolenie
+seal | pečať | aj: tuleň
+expensive | drahý
+ignore | ignorovať
+warning | varovanie
+barely | sotva
+diamond | diamant
+engaged | zasnúbený | aj: obsadený
+yard | dvor | aj: yard
+betray | zradiť
+gather | zhromaždiť
+role | úloha | rola
+legal | legálny | právny
+neighbourhood | štvrť | okolie
+revenge | pomsta
+junior | mladší
+competition | súťaž
+mystery | záhada
+slave | otrok
+describe | opísať
+likely | pravdepodobný
+grandfather | starý otec
+talent | talent
+sue | žalovať
+investigate | vyšetrovať
+airport | letisko
+frightened | vystrašený
+uniform | uniforma
+cancer | rakovina
+foreign | cudzí | zahraničný
+material | materiál
+crush | rozdrviť
+mirror | zrkadlo
+button | gombík | aj: tlačidlo
+temple | chrám
+obvious | zrejmý
+Christian | kresťanský
+reveal | odhaliť
+quarter | štvrtina | aj: štvrť
+rate | sadzba | aj: miera
+chocolate | čokoláda
+royal | kráľovský
+expert | odborník
+wrap | zabaliť
+capture | zajať
+Europe | Európa
+reporter | reportér
+scary | strašidelný
+represent | zastupovať
+thief | zlodej
+bored | znudený
+tank | nádrž | aj: tank
+clue | stopa | indícia
+jacket | bunda | sako
+snake | had
+complain | sťažovať sa
+boring | nudný
+romantic | romantický
+sexy | sexi
+particular | konkrétny
+appointment | schôdzka | termín (u lekára)
+silver | striebro
+iron | železo | aj: žehliť
+pity | ľútosť | what a pity = škoda
+pizza | pizza
+downstairs | dole | na prízemí
+magazine | časopis
+factory | továreň
+familiar | známy | povedomý
+loser | porazený | aj: lúzer
+punish | potrestať
+grade | známka | aj: stupeň
+behave | správať sa
+wipe | utrieť
+scientist | vedec
+bowl | misa
+insurance | poistenie
+toy | hračka
+regular | pravidelný
+political | politický
+licence | licencia | driving licence = vodičský preukaz
+cloud | oblak
+citizen | občan
+impress | zapôsobiť
+tail | chvost
+China | Čína
+fry | vyprážať
+pilot | pilot
+mail | pošta
+delicious | chutný
+proper | poriadny
+defeat | porážka | aj: poraziť
+hug | objatie | aj: objať
+lad | chlapec | britsky hovorovo
+advantage | výhoda
+studio | štúdio
+boot | čižma | aj: kufor auta
+debt | dlh
+knowledge | vedomosti
+guarantee | záruka
+eventually | nakoniec
+positive | pozitívny
+ashamed | zahanbený
+edge | okraj
+identify | identifikovať
+goal | cieľ | aj: gól
+penny | penny | minca
+tower | veža
+increase | zvýšiť
+data | údaje
+carefully | opatrne
+per | za | per hour = za hodinu
+link | odkaz | aj: spojiť
+healthy | zdravý
+adult | dospelý
+lack | nedostatok
+confess | priznať sa
+dawn | úsvit
+sink | umývadlo | aj: potopiť sa
+victory | víťazstvo
+treatment | liečba
+spin | točiť
+useless | zbytočný
+pour | naliať
+clever | múdry | šikovný
+nerve | nerv
+performance | výkon | aj: predstavenie
+apple | jablko
+exchange | výmena | aj: vymeniť
+television | televízia
+firm | firma | aj: pevný
+duck | kačica
+nightmare | nočná mora
+movement | pohyb
+union | odbory | aj: únia
+Monday | pondelok
+replace | nahradiť
+tax | daň
+affect | ovplyvniť
+palace | palác
+writer | spisovateľ
+awake | hore | bdelý
+apply | uchádzať sa | aj: použiť
+badly | zle
+pure | čistý | rýdzi
+mask | maska
+assure | uistiť
+document | dokument
+attend | navštevovať | zúčastniť sa
+stock | zásoba | aj: akcie
+golden | zlatý
+reward | odmena
+gain | získať
+rope | lano
+soup | polievka
+photograph | fotografia
+explosion | výbuch
+vision | videnie | aj: vízia
+wise | múdry
+yellow | žltý
+screen | obrazovka
+sexual | sexuálny
+wherever | kdekoľvek
+row | rad | aj: hádka (britsky)
+experiment | pokus
+regard | ohľad | regards = pozdravy
+bond | puto | aj: dlhopis
+pie | koláč | plnený
+chat | rozprávať sa | aj: chat
+council | rada | mestská
+doll | bábika
+yourselves | sami | vy sami, seba
+taxi | taxík
+metal | kov
+fruit | ovocie
+surround | obklopiť
+interrupt | prerušiť
+zero | nula
+scratch | škrabnúť
+prime | hlavný | prime minister = premiér
+traffic | doprava | aj: zápcha
+courage | odvaha
+surface | povrch
+Italian | taliansky | aj: taliančina
+grandmother | stará mama
+physical | fyzický
+recover | zotaviť sa
+piano | klavír
+route | trasa
+device | zariadenie
+sweets | sladkosti | cukríky; americky: candy
+below | pod
+secure | bezpečný | aj: zabezpečiť
+pot | hrniec
+midnight | polnoc
+snap | prasknúť | aj: lusknúť
+launch | spustiť | aj: štart
+aside | bokom
+wide | široký
+violence | násilie
+dust | prach
+operate | prevádzkovať | aj: operovať
+modern | moderný
+friendship | priateľstvo
+pride | hrdosť
+determine | určiť
+toast | hrianka | aj: prípitok
+flow | tok | aj: tiecť
+insult | urážka | aj: uraziť
+section | časť | oddiel
+sandwich | sendvič
+stress | stres
+ability | schopnosť
+available | dostupný | aj: voľný
+prayer | modlitba
+central | centrálny
+theme | téma
+bride | nevesta
+dozen | tucet
+protection | ochrana
+technology | technológia
+incident | incident
+guide | sprievodca
+border | hranica
+lion | lev
+illegal | nelegálny
+cast | obsadenie | aj: sadra
+generation | generácia
+solution | riešenie
+starve | hladovať
+compare | porovnať
+billion | miliarda
+sail | plachta | aj: plaviť sa
+grateful | vďačný
+extremely | mimoriadne
+express | vyjadriť | aj: expres
+capable | schopný
+progress | pokrok
+zone | zóna
+cancel | zrušiť
+literally | doslova
+deeply | hlboko
+campaign | kampaň
+sweat | pot | aj: potiť sa
+unbelievable | neuveriteľný
+circumstance | okolnosť
+curious | zvedavý
+culture | kultúra
+flash | blesk | záblesk
+prize | cena | výhra
+juice | džús
+sample | vzorka
+former | bývalý
+loan | pôžička
+apology | ospravedlnenie
+decent | slušný
+senior | starší | aj: senior
+possibility | možnosť
+desperate | zúfalý
+channel | kanál
+pen | pero
+dramatic | dramatický
+bat | netopier | aj: pálka
+properly | poriadne
+mostly | väčšinou
+product | výrobok
+smash | rozbiť
+directly | priamo
+measure | merať | aj: opatrenie
+false | nepravdivý
+coast | pobrežie
+hunting | lov
+silent | tichý
+twenty | dvadsať
+Germany | Nemecko
+range | rozsah | aj: dosah
+colleague | kolega
+Africa | Afrika
+intelligence | inteligencia | aj: tajná služba
+respond | odpovedať | reagovať
+article | článok
+spoil | pokaziť | aj: rozmaznať
+popular | obľúbený
+rubbish | odpadky | aj: nezmysel; americky: trash
+agency | agentúra
+swing | hojdačka | aj: hojdať sa
+tiger | tiger
+episode | epizóda
+champagne | šampanské
+belt | opasok
+rare | vzácny
+someday | jedného dňa
+chop | nasekať
+presence | prítomnosť
+sharp | ostrý
+internet | internet
+occur | vyskytnúť sa
+skip | preskočiť
+therefore | preto
+sand | piesok
+twist | skrútiť
+activity | aktivita
+benefit | výhoda | aj: dávka
+satisfy | uspokojiť
+fashion | móda
+annoy | otravovať
+quality | kvalita
+frame | rám
+propose | navrhnúť | aj: požiadať o ruku
+smoking | fajčenie
+April | apríl
+string | šnúra | aj: struna
+precious | vzácny | drahocenný
+youth | mladosť | aj: mládež
+negative | negatívny
+destiny | osud
+tool | nástroj
+tune | melódia
+rice | ryža
+aim | cieľ | aj: mieriť
+standard | štandard
+tap | kohútik | aj: ťuknúť
+exact | presný
+bow | luk | aj: ukloniť sa
+passion | vášeň
+tunnel | tunel
+ambulance | sanitka
+ordinary | obyčajný
+successful | úspešný
+email | e-mail
+task | úloha
+biscuit | sušienka | americky: cookie
+Japan | Japonsko
+fourth | štvrtý
+employee | zamestnanec
+manner | spôsob | manners = spôsoby
+retire | odísť do dôchodku
+merry | veselý | Merry Christmas = Veselé Vianoce
+contain | obsahovať
+attitude | postoj
+stairs | schody
+comfort | pohodlie | aj: utešiť
+failure | neúspech | zlyhanie
+series | seriál | aj: séria
+forbid | zakázať
+current | súčasný | aj: prúd
+garage | garáž
+anger | hnev
+darkness | tma
+friendly | priateľský
+sale | predaj | aj: výpredaj
+estate | majetok | statok
+cave | jaskyňa
+alert | ostražitý | aj: výstraha
+valley | údolie
+nasty | odporný
+salt | soľ
+expose | odhaliť
+flag | vlajka
+monitor | monitor | aj: sledovať
+policy | politika | pravidlá
+slap | facka
+maid | slúžka | chyžná
+thunder | hrom
+relate | súvisieť
+emotion | emócia
+exercise | cvičenie
+robot | robot
+thin | tenký | aj: chudý
+potato | zemiak
+relative | príbuzný
+register | zaregistrovať sa
+unusual | nezvyčajný
+equipment | vybavenie
+pattern | vzor
+conference | konferencia
+rude | nezdvorilý
+tattoo | tetovanie
+pipe | rúra | aj: fajka
+twin | dvojča
+root | koreň
+costume | kostým
+visitor | návštevník
+fishing | rybárčenie
+identity | totožnosť
+sometime | niekedy | v budúcnosti
+title | názov | aj: titul
+setting | prostredie | aj: nastavenie
+lend | požičať | niekomu
+comment | komentár
+balance | rovnováha | aj: zostatok
+delivery | doručenie
+theatre | divadlo | americky: theater
+succeed | uspieť
+library | knižnica
+similar | podobný
+injury | zranenie
+aid | pomoc
+equal | rovný | rovnaký
+fully | úplne
+influence | vplyv
+pump | pumpa
+gorgeous | nádherný
+rabbit | králik
+stretch | natiahnuť
+international | medzinárodný
+legend | legenda
+package | balík
+drawing | kresba
+trail | chodník | stopa
+disaster | katastrofa
+explanation | vysvetlenie
+flame | plameň
+agreement | dohoda
+bound | viazaný | bound to = určite
+exam | skúška
+background | pozadie
+reputation | povesť
+fund | fond
+politics | politika
+despite | napriek
+alcohol | alkohol
+argument | hádka | aj: argument
+abuse | zneužitie
+jam | džem | aj: zápcha
+mummy | mamička | aj: múmia
+exit | východ | z budovy
+singer | spevák
+prevent | zabrániť
+opposite | opačný | aj: oproti
+announce | oznámiť
+pet | domáce zviera
+intention | úmysel
+ton | tona
+award | ocenenie
+leak | únik | aj: tiecť (cez dieru)
+volunteer | dobrovoľník
+previously | predtým
+network | sieť
+gear | výstroj | aj: prevodový stupeň
+district | okres | štvrť
+industry | priemysel
+pin | špendlík | aj: PIN
+bay | záliv
+coincidence | náhoda
+per cent | percento
+normally | normálne
+tone | tón
+chill | chlad | chill out = oddýchnuť si
+education | vzdelanie
+mouse | myš
+confidence | sebavedomie | aj: dôvera
+dealer | díler | predajca
+individual | jednotlivec | aj: individuálny
+brand | značka
+shark | žralok
+habit | zvyk
+sheet | plachta | aj: hárok
+production | výroba
+guitar | gitara
+rumour | povesť | klebeta; americky: rumor
+pink | ružový
+revolution | revolúcia
+solid | pevný
+beloved | milovaný
+item | položka | vec
+drown | utopiť sa
+invent | vynájsť
+actual | skutočný
+proceed | pokračovať
+recall | spomenúť si
+muscle | sval
+panic | panika
+mental | duševný
+online | online
+orange | pomaranč | aj: oranžový
+highly | veľmi | vysoko
+float | plávať | na hladine
+emotional | citový
+impression | dojem
+champion | šampión
+cap | čiapka
+fighter | bojovník
+concentrate | sústrediť sa
+reaction | reakcia
+bump | náraz | aj: hrča
+entirely | úplne
+extraordinary | mimoriadny
+noble | ušľachtilý
+election | voľby
+committee | výbor
+tale | rozprávka | príbeh
+host | hostiteľ | aj: moderátor
+cutting | strihanie | aj: rezný
+engineer | inžinier
+coin | minca
+breast | prsia | aj: hrudník
+delay | meškanie
+greeting | pozdrav
+reckon | myslieť si | britsky hovorovo
+museum | múzeum
+butter | maslo
+wardrobe | šatník | skriňa; americky: closet
+glove | rukavica
+naturally | prirodzene
+farmer | farmár
+useful | užitočný
+capital | hlavné mesto | aj: kapitál
+repair | oprava | aj: opraviť
+temperature | teplota
+swallow | prehltnúť | aj: lastovička
+violent | násilný
+plain | obyčajný | aj: rovina
+childhood | detstvo
+behaviour | správanie | americky: behavior
+inch | palec | miera
+concert | koncert
+policeman | policajt
+version | verzia
+potential | potenciál
+heal | vyliečiť
+terrified | vydesený
+heavily | silno | ťažko
+hum | bzučať | aj: pospevovať
+terrific | úžasný
+impressive | pôsobivý
+bee | včela
+adventure | dobrodružstvo
+attract | priťahovať
+fuel | palivo
+Tuesday | utorok
+Thursday | štvrtok
+achieve | dosiahnuť
+locate | nájsť | lokalizovať
+ceremony | obrad
+lung | pľúca
+bean | fazuľa
+collection | zbierka
+league | liga
+sock | ponožka
+resist | odolať
+drama | dráma
+cruel | krutý
+flip | prevrátiť
+graduate | absolvent | aj: zmaturovať, promovať
+lane | pruh | aj: úzka cesta
+quietly | potichu
+inspire | inšpirovať
+wander | túlať sa
+dirt | špina
+punishment | trest
+basement | suterén
+urgent | naliehavý
+profit | zisk
+recommend | odporučiť
+charity | charita
+sofa | pohovka | aj: couch
+damned | prekliaty
+daily | denný | aj: denne
+hammer | kladivo
+specific | konkrétny
+unique | jedinečný
+wallet | peňaženka
+cage | klietka
+classic | klasický
+accent | prízvuk
+tradition | tradícia
+complaint | sťažnosť
+ski | lyžovať | aj: lyža
+outfit | oblečenie | úbor
+transport | doprava
+massive | obrovský
+pathetic | úbohý
+fence | plot
+species | druh | biologický
+mighty | mocný
+entrance | vchod
+function | funkcia
+review | recenzia | aj: preskúmať
+fever | horúčka
+communication | komunikácia
+method | metóda
+self | ja | samého seba
+religion | náboženstvo
+admire | obdivovať
+organise | zorganizovať | americky: organize
+unknown | neznámy
+occasion | príležitosť
+passenger | cestujúci
+sweep | zametať
+exhausted | vyčerpaný
+producer | producent
+slide | šmýkať sa | aj: šmykľavka
+division | oddelenie | aj: delenie
+refer | odkazovať
+fox | líška
+log | poleno | aj: záznam
+plastic | plast | aj: plastový
+shy | hanblivý
+bush | ker
+shave | holiť sa
+element | prvok
+dive | potápať sa
+mobile | mobil | britsky: mobilný telefón
+sensitive | citlivý
+hopefully | dúfajme
+appeal | odvolanie | aj: príťažlivosť
+slam | buchnúť
+establish | založiť
+dancer | tanečník
+thrill | vzrušenie
+cent | cent
+approve | schváliť
+suspicious | podozrivý
+baseball | bejzbal
+maintain | udržiavať
+elephant | slon
+turtle | korytnačka
+steady | stabilný
+virus | vírus
+crisis | kríza
+particularly | najmä
+flee | utiecť
+improve | zlepšiť
+shelter | úkryt
+tend | mať sklon
+collapse | zrútiť sa
+advert | reklama | hovorovo: ad
+passport | pas
+publish | uverejniť
+contest | súťaž
+civil | občiansky
+June | jún
+session | sedenie
+golf | golf
+ending | koniec | záver
+motion | pohyb | aj: návrh
+imagination | predstavivosť
+lifetime | život | celý život
+miserable | mizerný | nešťastný
+declare | vyhlásiť
+cabin | chata | aj: kajuta
+valuable | cenný
+arrangement | dohoda | aj: usporiadanie
+develop | vyvinúť | rozvíjať
+gross | nechutný | aj: hrubý (zisk)
+depressed | deprimovaný
+toe | prst na nohe
+stable | stabilný | aj: stajňa
+terribly | strašne
+grass | tráva
+Italy | Taliansko
+battery | batéria
+permit | povolenie | aj: dovoliť
+height | výška
+praise | chváliť
+response | odpoveď
+thick | hrubý
+delight | potešenie
+procedure | postup
+gym | posilňovňa
+anytime | kedykoľvek
+candle | sviečka
+Bible | Biblia
+turkey | morka
+fifth | piaty
+angle | uhol
+sauce | omáčka
+branch | konár | aj: pobočka
+therapy | terapia
+choke | dusiť sa
+port | prístav
+mysterious | záhadný
+clinic | klinika
+fairy | víla
+signature | podpis
+afterwards | potom | neskôr
+fetch | priniesť | ísť po
+melt | topiť sa
+purse | peňaženka | dámska
+scale | stupnica | aj: váha
+organisation | organizácia | americky: organization
+jungle | džungľa
+territory | územie
+mix | zmiešať
+spill | rozliať
+routine | rutina
+instruction | pokyn
+nephew | synovec
+scan | skenovať
+poem | báseň
+metre | meter | americky: meter
+personality | osobnosť
+advise | poradiť
+injured | zranený
+selfish | sebecký
+brush | kefa | aj: kartáčovať
+toss | hodiť
+throughout | počas celého
+goodnight | dobrú noc
+towel | uterák
+squeeze | stlačiť
+helicopter | vrtuľník
+homework | domáca úloha
+blessing | požehnanie
+practically | prakticky
+steel | oceľ
+financial | finančný
+ease | ľahkosť | aj: zmierniť
+distract | rozptýliť
+footstep | krok
+sheep | ovca
+goat | koza
+principal | riaditeľ | školy; aj: hlavný
+chemical | chemický
+painful | bolestivý
+bubble | bublina
+consequence | následok
+headache | bolesť hlavy
+facility | zariadenie
+interfere | zasahovať
+actress | herečka
+bend | ohnúť sa
+faint | omdlieť
+attractive | príťažlivý
+construction | stavba
+beef | hovädzie mäso
+environment | životné prostredie
+payment | platba
+scar | jazva
+commercial | obchodný | aj: reklama
+hip | bedro
+recent | nedávny
+tan | opálenie
+novel | román
+dial | vytočiť číslo
+Jewish | židovský
+reject | odmietnuť
+adopt | adoptovať
+invitation | pozvanie
+make-up | make-up | líčidlá
+rage | zúrivosť
+examine | preskúmať
+Russia | Rusko
+obey | poslúchať
+tube | trubica | aj: londýnske metro
+profile | profil
+distant | vzdialený
+electricity | elektrina
+maths | matematika | americky: math
+technique | technika
+status | stav | postavenie
+symbol | symbol
+possess | vlastniť
+observe | pozorovať
+audition | konkurz
+frankly | úprimne
+festival | festival
+average | priemerný
+generous | štedrý
+indicate | naznačiť
+jet | prúdové lietadlo
+brake | brzda
+salad | šalát
+underground | podzemný | aj: metro
+brick | tehla
+principle | princíp
+religious | náboženský
+tick | tikať | aj: odfajknúť
+rank | hodnosť
+western | západný
+lean | oprieť sa
+attach | pripojiť
+tag | štítok
+underneath | pod | dole
+belly | brucho
+seed | semeno
+surgeon | chirurg
+incredibly | neuveriteľne
+electric | elektrický
+complex | zložitý
+anniversary | výročie
+doorbell | zvonček pri dverách
+impact | dopad
+Wednesday | streda
+needle | ihla
+timing | načasovanie
+fee | poplatok
+objection | námietka
+pile | kopa
+patience | trpezlivosť
+foolish | hlúpy
+judgement | úsudok | aj: rozsudok
+compromise | kompromis
+boil | variť | vodu
+appearance | vzhľad
+feature | vlastnosť | aj: funkcia
+Spain | Španielsko
+foster | pestúnsky
+awkward | trápny
+structure | štruktúra
+filthy | špinavý
+backup | záloha
+brief | krátky
+conscience | svedomie
+rebel | rebel
+basic | základný
+possession | vlastníctvo
+pleasant | príjemný
+weigh | vážiť
+patch | záplata
+relieved | uľavený
+forth | vpred | and so forth = a tak ďalej
+grey | sivý | americky: gray
+album | album
+organ | orgán | aj: organ
+survivor | preživší
+encourage | povzbudiť
+guilt | vina
+react | reagovať
+minor | menší | aj: neplnoletý
+burst | prasknúť
+shore | breh
+officially | oficiálne
+unhappy | nešťastný
+atmosphere | atmosféra
+compliment | kompliment
+slight | mierny
+smooth | hladký
+reasonable | rozumný
+polish | leštiť
+beard | brada | fúzy
+statue | socha
+beside | vedľa
+candidate | kandidát
+nearby | neďaleko
+extreme | extrémny
+motor | motor
+offend | uraziť
+net | sieť
+native | rodný | aj: domorodec
+cable | kábel
+vanish | zmiznúť
+unlike | na rozdiel od
+relation | vzťah
+content | obsah | aj: spokojný
+kit | súprava
+steak | steak
+thus | teda
+await | očakávať
+divide | rozdeliť
+instinct | inštinkt
+loyal | verný
+blanket | deka
+fade | vyblednúť
+stranger | cudzinec | neznámy človek
+ex | bývalý partner | hovorovo
+reduce | znížiť
+rotten | zhnitý
+paradise | raj
+eliminate | odstrániť
+meantime | in the meantime = medzitým
+powder | prášok
+tent | stan
+development | vývoj | rozvoj
+reserve | rezervovať | aj: rezerva
+tragedy | tragédia
+banana | banán
+heel | päta | aj: podpätok
+slightly | mierne
+laundry | bielizeň | pranie
+pan | panvica
+lousy | mizerný
+existence | existencia
+fifty | päťdesiat
+chew | žuť
+strategy | stratégia
+spider | pavúk
+assignment | úloha | zadanie
+chairman | predseda
+circus | cirkus
+eagle | orol
+confident | sebavedomý
+expense | výdavok
+uncomfortable | nepohodlný
+population | obyvateľstvo
+precisely | presne
+Greek | grécky | aj: gréčtina
+merely | iba
+underwear | spodná bielizeň
+romance | romantika
+pearl | perla
+farewell | rozlúčka
+intelligent | inteligentný
+liberty | sloboda
+protest | protest
+relief | úľava
+footage | záber | videozáznam
+mud | blato
+engagement | zasnúbenie
+lecture | prednáška
+palm | dlaň | aj: palma
+burger | hamburger
+bounce | odraziť sa
+belief | viera | presvedčenie
+thirty | tridsať
+hers | jej | patriaci jej: it's hers
+rely | spoliehať sa
+Britain | Británia
+dine | večerať | stolovať
+curtain | záves
+humanity | ľudstvo
+reverse | obrátiť | aj: cúvať
+fantasy | fantázia
+instance | prípad | for instance = napríklad
+loyalty | vernosť
+encounter | stretnutie
+drain | odtok
+motorway | diaľnica | americky: highway
+resource | zdroj
+noon | poludnie
+diet | strava | aj: diéta
+alley | ulička
+previous | predchádzajúci
+tense | napätý
+sales | predaj | tržby
+lemon | citrón
+beneath | pod
+dock | dok | prístavisko
+deaf | hluchý
+bucket | vedro
+necklace | náhrdelník
+conflict | konflikt
+journalist | novinár
+embrace | objať
+twelve | dvanásť
+corn | kukurica
+technically | technicky
+quote | citát | aj: cenová ponuka
+steam | para
+expression | výraz
+accomplish | dosiahnuť
+oxygen | kyslík
+locker | skrinka
+custom | zvyk | customs = colnica
+discovery | objav
+slice | plátok
+scientific | vedecký
+chaos | chaos
+pursue | prenasledovať | aj: usilovať sa
+stubborn | tvrdohlavý
+burden | bremeno
+salary | plat
+August | august
+intense | intenzívny
+liver | pečeň
+communicate | komunikovať
+absolute | absolútny
+decade | desaťročie
+instrument | nástroj | hudobný
+ideal | ideálny
+compete | súťažiť
+unable | neschopný | be unable to = nemôcť
+invest | investovať
+foundation | nadácia | aj: základ
+obsessed | posadnutý
+creepy | strašidelný
+flood | povodeň
+nest | hniezdo
+conclusion | záver
+meanwhile | medzitým
+blonde | blondínka | aj: blond
+region | región
+weakness | slabosť
+whale | veľryba
+drawer | zásuvka | v nábytku
+jazz | jazz
+worthy | hodný | zaslúžiaci si
+suitcase | kufor
+display | displej | aj: vystaviť
+furniture | nábytok
+serving | porcia
+stamp | známka | poštová
+withdraw | vybrať | peniaze; aj: stiahnuť sa
+softly | jemne
+vegetable | zelenina
+snack | desiata | ľahké jedlo
+worm | červ
+Catholic | katolícky
+dessert | dezert
+soap | mydlo
+remote | vzdialený | aj: diaľkový ovládač
+waiter | čašník
+destruction | zničenie
+lightning | blesk
+core | jadro
+priority | priorita
+cheek | líce
+fascinating | fascinujúci
+concept | koncept
+proposal | návrh | aj: žiadosť o ruku
+investment | investícia
+politician | politik
+soil | pôda
+deadly | smrteľný
+ambassador | veľvyslanec
+horror | hrôza | aj: horor
+southern | južný
+chap | chlapík | britsky hovorovo
+July | júl
+speaker | rečník | aj: reproduktor
+typical | typický
+lamb | jahňa | aj: jahňacie mäso
+medication | lieky
+discussion | diskusia
+medal | medaila
+divine | božský
+frog | žaba
+entry | vstup
+pillow | vankúš
+chapter | kapitola
+sailor | námorník
+helpful | nápomocný
+supper | večera | ľahká
+comedy | komédia
+description | opis
+bruise | modrina
+balloon | balón
+moral | morálny | aj: ponaučenie
+grief | smútok | žiaľ
+thirsty | smädný
+restore | obnoviť
+extend | predĺžiť
+random | náhodný
+massage | masáž
+active | aktívny
+safely | bezpečne
+bitter | horký
+musical | hudobný | aj: muzikál
+invisible | neviditeľný
+pub | krčma | pub
+peaceful | pokojný
+talented | talentovaný
+granny | babička
+explore | preskúmať
+upper | horný
+suggestion | návrh
+baker | pekár
+puzzle | hádanka | aj: skladačka
+negotiate | vyjednávať
+accompany | sprevádzať
+groom | ženích
+comic | komiks | aj: komický
+temper | povaha | lose your temper = rozčúliť sa
+European | európsky
+fabulous | báječný
+plug | zástrčka
+naughty | nezbedný
+global | globálny
+resident | obyvateľ
+constantly | neustále
+promote | povýšiť | aj: propagovať
+nicely | pekne
+flatmate | spolubývajúci | americky: roommate
+entertain | zabávať
+survival | prežitie
+deposit | záloha | zábezpeka
+tourist | turista
+lamp | lampa
+assign | prideliť
+chin | brada | časť tváre
+appropriate | vhodný
+wealth | bohatstvo
+broad | široký
+fond | be fond of = mať rád
+narrow | úzky
+editor | redaktor
+fifteen | pätnásť
+poet | básnik
+cycle | cyklus | aj: bicyklovať
+parade | prehliadka | sprievod
+honeymoon | svadobná cesta
+critical | kritický
+Scotland | Škótsko
+September | september
+illness | choroba
+enormous | obrovský
+debate | debata
+diary | denník | aj: kalendár (britsky)
+cherry | čerešňa
+cinema | kino | americky: movie theater
+web | sieť | aj: web
+happily | šťastne
+peanut | arašid
+counter | pult
+erase | vymazať
+teenager | tínedžer
+raw | surový
+purchase | nákup
+flush | spláchnuť
+management | vedenie
+budget | rozpočet
+shrink | zmenšiť sa
+remarkable | pozoruhodný
+cooperate | spolupracovať
+sum | suma
+halfway | v polovici cesty
+fridge | chladnička
+reply | odpoveď | aj: odpovedať
+designer | dizajnér
+awfully | strašne
+differently | inak
+magnificent | veľkolepý
+application | žiadosť | aj: aplikácia
+spray | sprej
+menu | jedálny lístok | aj: menu
+reception | recepcia
+currently | momentálne
+stream | potok | aj: prúd
+label | štítok
+poetry | poézia
+nap | zdriemnutie si
+multiple | viacnásobný
+shortly | čoskoro
+kidney | oblička
+anxious | úzkostlivý | znepokojený
+basketball | basketbal
+flatter | lichotiť
+tissue | papierová vreckovka | aj: tkanivo
+musician | hudobník
+sausage | klobása | párok
+pork | bravčové mäso
+paperwork | papierovanie
+celebration | oslava
+lazy | lenivý
+celebrity | celebrita
+magical | čarovný
+gig | koncert | hovorovo
+basket | kôš
+madness | šialenstvo
+freezing | mrazivý
+stir | miešať
+skirt | sukňa
+bake | piecť
+wrist | zápästie
+error | chyba
+niece | neter
+cruise | plavba | výletná
+pepper | korenie | aj: paprika
+sober | triezvy
+roast | pečený | aj: piecť
+carpet | koberec
+thumb | palec | na ruke
+reference | odkaz | aj: referencia
+suspicion | podozrenie
+sew | šiť
+stain | škvrna
+gossip | klebety
+resign | odstúpiť | z funkcie
+photographer | fotograf
+tease | doberať si
+promotion | povýšenie | aj: propagácia
+homeless | bezdomovec | aj: bez domova
+clap | tlieskať
+pace | tempo
+unfortunate | nešťastný
+meeting | stretnutie | porada
+humour | humor | americky: humor
+detect | zistiť
+select | vybrať
+privacy | súkromie
+wisdom | múdrosť
+translate | preložiť
+temporary | dočasný
+rib | rebro
+effective | účinný
+analysis | analýza
+butcher | mäsiar
+butterfly | motýľ
+basis | základ
+misunderstanding | nedorozumenie
+combination | kombinácia
+inner | vnútorný
+privilege | výsada
+vodka | vodka
+necessarily | nevyhnutne | not necessarily = nie nutne
+envelope | obálka
+zoo | zoo
+terror | teror
+creative | tvorivý
+various | rôzny
+amuse | pobaviť
+grandson | vnuk
+blank | prázdny
+humble | skromný
+vast | rozľahlý
+crossing | priechod | aj: prechod
+helmet | prilba
+expand | rozšíriť
+avenue | trieda | široká ulica
+reservation | rezervácia
+sore | boľavý | sore throat = bolesť hrdla
+abroad | v zahraničí
+symptom | príznak
+entertainment | zábava
+predict | predpovedať
+solar | slnečný
+dot | bodka
+mug | hrnček
+announcement | oznámenie
+goose | hus
+difficulty | ťažkosť
+wage | mzda
+independent | nezávislý
+fuss | rozruch | make a fuss = robiť cirkus
+collar | golier | aj: obojok
+Irish | írsky
+October | október
+scandal | škandál
+euro | euro
+chart | graf | aj: rebríček
+inn | hostinec
+persuade | presvedčiť
+update | aktualizácia
+sunshine | slnečný svit
+arrival | príchod
+assist | asistovať
+depth | hĺbka
+tragic | tragický
+painting | maľba | obraz
+commitment | záväzok
+tennis | tenis
+traditional | tradičný
+delicate | jemný
+cocktail | koktail
+tomato | paradajka
+nowadays | v súčasnosti
+northern | severný
+ant | mravec
+companion | spoločník
+ban | zákaz | aj: zakázať
+Australia | Austrália
+gently | jemne
+snore | chrápať
+define | definovať
+certificate | osvedčenie | aj: vysvedčenie
+backwards | dozadu
+rear | zadný
+bin | kôš na smeti | americky: trash can
+bench | lavička
+spark | iskra
+leather | koža | materiál
+bacon | slanina
+Dutch | holandský
+permanent | trvalý
+alternative | alternatíva
+sunny | slnečný | o počasí
+consult | poradiť sa
+myth | mýtus
+unfair | nespravodlivý
+polite | zdvorilý
+bargain | výhodná kúpa
+illusion | ilúzia
+motorbike | motorka | americky: motorcycle
+reflect | odrážať | aj: premýšľať
+pistol | pištoľ
+ham | šunka
+poster | plagát
+resolve | vyriešiť
+fold | zložiť | poskladať
+absurd | absurdný
+unlock | odomknúť
+economy | ekonomika
+insect | hmyz
+receipt | bloček | potvrdenka
+overcome | prekonať
+theft | krádež
+cleaner | upratovačka
+frustrated | frustrovaný
+adore | zbožňovať
+cabinet | skrinka | aj: vláda (kabinet)
+tin | plechovka | aj: cín
+cricket | kriket | aj: svrček
+closely | zblízka | dôkladne
+length | dĺžka
+perfume | parfum
+combine | kombinovať
+tension | napätie
+rubber | guma
+November | november
+discipline | disciplína
+unconscious | v bezvedomí
+fairly | dosť | aj: spravodlivo
+infection | infekcia
+immediate | okamžitý
+hunger | hlad
+educate | vzdelávať
+fame | sláva
+nanny | opatrovateľka
+liquid | tekutina
+harsh | krutý | drsný
+severe | vážny | prísny
+recipe | recept | na jedlo
+ladder | rebrík
+cemetery | cintorín
+vulnerable | zraniteľný
+greet | pozdraviť
+hint | náznak
+dip | namočiť
+phrase | fráza
+rhythm | rytmus
+ankle | členok
+disagree | nesúhlasiť
+luggage | batožina
+clothing | oblečenie
+torch | baterka | britsky; aj: fakľa
+gallery | galéria
+unexpected | nečakaný
+silk | hodváb
+opponent | súper
+instant | okamžitý | aj: okamih
+electronic | elektronický
+overnight | cez noc
+oven | rúra | na pečenie
+dignity | dôstojnosť
+urge | nutkanie | aj: naliehať
+coal | uhlie
+excitement | vzrušenie
+initial | počiatočný
+jumper | sveter | britsky; americky: sweater
+passage | pasáž | aj: chodba
+crab | krab
+pale | bledý
+copper | meď
+cotton | bavlna
+vomit | zvracať
+ambition | ambícia
+embassy | veľvyslanectvo
+scent | vôňa
+pigeon | holub
+elsewhere | inde
+practical | praktický
+purple | fialový
+noodle | rezance
+exception | výnimka
+businessman | podnikateľ
+eastern | východný
+December | december
+clerk | úradník
+anonymous | anonymný
+bold | odvážny | aj: tučný (písmo)
+stack | kopa
+grill | gril
+sixth | šiesty
+dinosaur | dinosaurus
+adjust | upraviť
+stiff | stuhnutý
+author | autor
+shade | tieň
+ceiling | strop
+primary | základný | primary school = základná škola
+T-shirt | tričko
+onion | cibuľa
+finance | financie
+surf | surfovať
+affection | náklonnosť
+luckily | našťastie
+grocer's | potraviny | obchod; americky: grocery store
+hesitate | váhať
+harbour | prístav | americky: harbor
+gesture | gesto
+appetite | chuť do jedla
+submit | predložiť
+aircraft | lietadlo
+bracelet | náramok
+significant | významný
+spoon | lyžica
+strict | prísny
+foreigner | cudzinec
+earthquake | zemetrasenie
+picnic | piknik
+rainbow | dúha
+destination | cieľ cesty
+luxury | luxus
+waitress | čašníčka
+chess | šach
+café | kaviareň
+jar | pohár | zaváraninový
+bonus | prémia
+painter | maliar
+journal | časopis | aj: denník
+amateur | amatér
+broadcast | vysielanie
+neat | úhľadný
+estimate | odhad | aj: odhadnúť
+pencil | ceruzka
+pancake | palacinka
+donkey | osol
+kindness | láskavosť
+sunset | západ slnka
+website | webová stránka
+risky | riskantný
+fur | srsť | kožušina
+January | január
+eleven | jedenásť
+ginger | zázvor | aj: ryšavý
+hobby | koníček
+kindly | láskavo
+nickname | prezývka
+glue | lepidlo
+envy | závisť
+democracy | demokracia
+olive | oliva
+recovery | zotavenie
+jaw | čeľusť
+accidentally | náhodou
+sympathy | súcit
+umbrella | dáždnik
+toothbrush | zubná kefka
+toothpaste | zubná pasta
+shampoo | šampón
+tram | električka
+platform | nástupište
+chemist's | lekáreň | aj: pharmacy
+supermarket | supermarket
+traffic lights | semafor
+crossroads | križovatka
+rucksack | ruksak
+washing machine | práčka
+February | február
+thirteen | trinásť
+fourteen | štrnásť
+sixteen | šestnásť
+seventeen | sedemnásť
+eighteen | osemnásť
+nineteen | devätnásť
+forty | štyridsať
+sixty | šesťdesiat
+seventy | sedemdesiat
+eighty | osemdesiat
+ninety | deväťdesiat
+dentist | zubár
+fork | vidlička
+carrot | mrkva
+cucumber | uhorka
+garlic | cesnak
+strawberry | jahoda
+grape | hrozno
+pear | hruška
+peach | broskyňa
+salmon | losos
+flour | múka
+yoghurt | jogurt
+cereal | cereálie
+bakery | pekáreň
+petrol | benzín | americky: gas
+petrol station | benzínová pumpa
+car park | parkovisko | americky: parking lot
+timetable | cestovný poriadok | aj: rozvrh
+sunglasses | slnečné okuliare
+shorts | kraťasy
+scarf | šál
+trainers | tenisky | americky: sneakers
+earring | náušnica
+charger | nabíjačka
+laptop | notebook
+password | heslo
+keyboard | klávesnica
+printer | tlačiareň
+app | aplikácia
+download | stiahnuť
+cloudy | zamračený
+foggy | hmlistý
+elbow | lakeť
+grandchild | vnúča
+granddaughter | vnučka
+landlord | prenajímateľ
+heating | kúrenie
+plumber | inštalatér
+armchair | kreslo
+shelf | polica
+cupboard | skrinka | kuchynská
+kettle | rýchlovarná kanvica
+microwave | mikrovlnka
+dishwasher | umývačka riadu
+balcony | balkón
+living room | obývačka
+hairdresser | kaderník
+haircut | strih vlasov
+queue | rad | aj: stáť v rade; americky: line
+pavement | chodník | americky: sidewalk
+roundabout | kruhový objazd
+tyre | pneumatika | americky: tire
+pedestrian | chodec
+cash machine | bankomat | aj: ATM
+discount | zľava
+refund | vrátenie peňazí
+swimsuit | plavky
+blouse | blúzka
+glasses | okuliare
+pyjamas | pyžamo | americky: pajamas
+sandal | sandál
+duvet | perina
+mattress | matrac
+napkin | servítka
+tray | podnos
+toaster | hriankovač
+freezer | mraznička
+broom | metla
+hoover | vysávač | aj: vacuum cleaner
+recycling | recyklácia

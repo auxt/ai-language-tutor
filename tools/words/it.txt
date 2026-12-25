@@ -1,0 +1,3003 @@
+# Italian: the 3,000 most frequent words in film and TV subtitles (FrequencyWords, OpenSubtitles 2018, CC BY-SA 4.0),
+# lemmatised and cleaned by hand (names, interjections, swearing removed); nouns with their article; everyday words added at the end.
+# Format: word | Slovak meaning | note
+il / la | ten / tá | určitý člen
+essere | byť
+e | a
+avere | mať
+non | nie | zápor pred slovesom
+che | že | aj: ktorý, čo
+un / una | jeden / jedna | neurčitý člen
+di | z | aj: o, od
+a | k | aj: do, v
+per | pre | aj: cez, aby
+fare | robiť
+in | v
+mi | mne | aj: ma
+questo | tento
+si | sa | zvratné zámeno
+potere | môcť
+la cosa | vec
+stare | byť | stav, miesto; aj: zostať
+ma | ale
+volere | chcieť
+mio | môj
+andare | ísť
+dovere | musieť
+con | s
+no | nie
+ti | tebe | aj: ťa
+tutto | všetko | aj: celý
+se | ak
+da | od | aj: z, u
+quello | tamten
+come | ako
+io | ja
+ci | nám | aj: tam
+sapere | vedieť
+bene | dobre
+dire | povedať
+tuo | tvoj
+suo | jeho / jej
+qui | tu
+vedere | vidieť
+solo | len | aj: sám
+tu | ty
+pensare | myslieť
+me | mňa | zdôraznené
+te | teba | zdôraznené
+ora | teraz | aj: hodina
+altro | iný | aj: ďalší
+quando | kedy | aj: keď
+sì | áno
+lei | ona | aj: vy (zdvorilé)
+parlare | hovoriť
+venire | prísť
+il signore | pán
+molto | veľmi | aj: veľa
+sentire | počuť | aj: cítiť
+prendere | vziať
+credere | veriť
+perché | prečo | aj: pretože
+mai | nikdy
+o | alebo
+anche | aj | tiež
+trovare | nájsť
+grazie | ďakujem
+chi | kto
+più | viac
+lui | on
+allora | tak | potom
+lasciare | nechať
+prima | predtým | aj: najprv
+vero | pravdivý
+chiamare | volať
+niente | nič
+qualcosa | niečo
+così | tak
+nostro | náš
+dare | dať
+davvero | naozaj
+ancora | ešte
+la casa | dom | aj: domov
+capire | rozumieť
+dove | kde
+su | na
+l'amico | priateľ | kamarát
+piacere | páčiť sa | mi piace = páči sa mi
+la volta | raz | due volte = dvakrát
+noi | my
+due | dva
+quindi | teda
+bello | pekný
+aspettare | čakať
+l'anno | rok
+guardare | pozerať
+quanto | koľko
+l'uomo | muž | aj: človek
+certo | istý | aj: iste
+mettere | položiť
+sembrare | zdať sa
+sempre | vždy
+tornare | vrátiť sa
+proprio | práve | aj: vlastný
+il tempo | čas | aj: počasie
+loro | oni | aj: ich
+cercare | hľadať
+nessuno | nikto
+forse | možno
+il giorno | deň
+morire | zomrieť
+la parte | časť
+chiedere | pýtať sa | aj: žiadať
+il ragazzo | chlapec | aj: frajer
+poi | potom
+la vita | život
+arrivare | prísť | doraziť
+fuori | vonku
+buono | dobrý
+nuovo | nový
+portare | priniesť | aj: nosiť
+la persona | osoba
+uccidere | zabiť
+conoscere | poznať
+qualcuno | niekto
+il lavoro | práca
+stesso | rovnaký | aj: sám
+voi | vy
+riuscire | podariť sa | dokázať
+Dio | Boh
+il posto | miesto
+dopo | po | aj: potom
+tanto | toľko | aj: veľa
+adesso | teraz
+il padre | otec
+il bisogno | potreba | avere bisogno = potrebovať
+già | už
+tenere | držať
+la via | cesta | aj: ulica
+vostro | váš
+meglio | lepšie
+dispiacere | ľutovať | mi dispiace = je mi ľúto
+il modo | spôsob
+uscire | vyjsť
+sicuro | istý | bezpečný
+giusto | správny | aj: spravodlivý
+aiutare | pomôcť
+servire | slúžiť | aj: byť treba
+troppo | príliš
+ogni | každý
+senza | bez
+il figlio | syn
+il problema | problém
+qualche | nejaký | niekoľko
+succedere | stať sa
+ecco | hľa | tu je
+la donna | žena
+entrare | vstúpiť
+male | zle
+la ragazza | dievča | aj: priateľka
+la mamma | mama
+grande | veľký
+tra | medzi
+la madre | matka
+finire | skončiť
+il favore | láskavosť | per favore = prosím
+il successo | úspech
+il momento | chvíľa
+pronto | pripravený | aj: haló
+passare | prejsť
+pregare | prosiť | aj: modliť sa
+la mano | ruka
+quale | ktorý
+il tipo | typ | aj: chlapík
+il bambino | dieťa | chlapček
+ascoltare | počúvať
+l'idea | nápad
+provare | skúsiť
+la scusa | ospravedlnenie | scusa = prepáč
+lavorare | pracovať
+piccolo | malý
+amare | milovať
+i soldi | peniaze
+il caso | prípad
+appena | hneď ako | aj: sotva
+vivere | žiť
+il nome | meno
+la forza | sila
+tre | tri
+oggi | dnes
+l'accordo | dohoda | d'accordo = súhlasím
+ricordare | pamätať si | aj: pripomenúť
+bastare | stačiť
+la gente | ľudia
+scusare | ospravedlniť | mi scusi = prepáčte
+dentro | vnútri
+leggere | čítať
+diventare | stať sa
+la famiglia | rodina
+il mondo | svet
+la faccia | tvár
+nulla | nič
+la ragione | rozum | avere ragione = mať pravdu
+mangiare | jesť
+rimanere | zostať
+insieme | spolu
+la notte | noc
+la testa | hlava
+secondo | druhý | aj: podľa
+la storia | príbeh | aj: história
+usare | používať
+mandare | poslať
+il tesoro | poklad | oslovenie: zlatko
+sotto | pod
+smettere | prestať
+perdere | stratiť | aj: prehrať
+unico | jediný
+il dottore | lekár | doktor
+l'aiuto | pomoc
+la settimana | týždeň
+il minuto | minúta
+la moglie | manželka
+cambiare | zmeniť
+il fratello | brat
+preoccupare | znepokojovať | preoccuparsi = robiť si starosti
+sperare | dúfať
+l'occhio | oko
+migliore | lepší
+primo | prvý
+iniziare | začať
+meno | menej
+piano | potichu | pomaly
+bravo | šikovný
+l'amore | láska
+avanti | dopredu | avanti! = ďalej!
+restare | zostať
+la macchina | auto | aj: stroj
+la polizia | polícia
+lì | tam
+il capo | šéf
+bere | piť
+la fine | koniec
+la paura | strach
+mentre | zatiaľ čo
+sedere | sedieť
+serio | vážny
+fino a | až do
+felice | šťastný
+il punto | bod
+la prova | dôkaz | aj: skúška
+domani | zajtra
+la parola | slovo
+pagare | platiť
+la domanda | otázka
+abbastanza | dosť
+poco | málo
+il giro | kolo | aj: prechádzka
+presto | skoro
+rendere | vrátiť | aj: urobiť (nejakým)
+vicino | blízko | aj: sused
+comunque | aj tak | každopádne
+fantastico | úžasný
+seguire | nasledovať
+il mese | mesiac
+nemmeno | ani
+la sera | večer
+strano | zvláštny
+dormire | spať
+importante | dôležitý
+neanche | ani
+la strada | cesta | ulica
+significare | znamenať
+qua | tu
+il diavolo | diabol
+la figlia | dcéra
+quasi | takmer
+chiudere | zatvoriť
+la colpa | vina
+prossimo | budúci | ďalší
+sparare | strieľať
+contro | proti
+controllare | skontrolovať
+alcuno | nejaký | niektorý
+muovere | pohnúť
+l'agente | agent | aj: policajt
+intendere | mať na mysli
+salvare | zachrániť | aj: uložiť
+vecchio | starý
+importare | záležať | non importa = nevadí
+ultimo | posledný
+invece | namiesto toho
+la terra | zem
+il passo | krok
+rispondere | odpovedať
+il dollaro | dolár
+immaginare | predstaviť si
+incontrare | stretnúť
+fermare | zastaviť
+trattare | jednať | aj: zaobchádzať
+il numero | číslo
+almeno | aspoň
+funzionare | fungovať
+caro | drahý | aj: milý
+la scuola | škola
+possibile | možný
+sposare | oženiť sa | vydať sa
+fermo | nehybný | stáť!
+il cuore | srdce
+sbagliare | pomýliť sa
+magari | možno | kiežby
+aprire | otvoriť
+comprare | kúpiť
+difficile | ťažký | náročný
+ricevere | dostať | prijať
+cominciare | začať
+forte | silný
+il papà | otecko
+stasera | dnes večer
+decidere | rozhodnúť
+diverso | iný | rôzny
+giocare | hrať sa | aj: hrať (šport)
+il corpo | telo
+vincere | vyhrať
+indietro | dozadu
+il marito | manžel
+capitare | stať sa
+parere | zdať sa | aj: názor
+il sangue | krv
+mezzo | pol | aj: stred
+la stanza | izba
+tirare | ťahať
+tardi | neskoro
+l'acqua | voda
+pure | tiež | len
+ieri | včera
+il ricordo | spomienka
+la festa | oslava | aj: sviatok
+l'affare | obchod | záležitosť
+lungo | dlhý
+il telefono | telefón
+il piede | noha | chodidlo
+la sorella | sestra
+veramente | naozaj
+ottimo | výborný
+qualsiasi | akýkoľvek
+scoprire | objaviť
+scappare | utiecť
+verso | smerom k
+il senso | zmysel
+la roba | veci | hovorovo
+dimenticare | zabudnúť
+il gioco | hra
+il sacco | vrece | un sacco di = kopa
+entrambi | obaja
+togliere | odstrániť | vyzliecť
+il resto | zvyšok | aj: drobné
+dietro | za | vzadu
+alto | vysoký
+mancare | chýbať
+la foto | fotka
+continuare | pokračovať
+brutto | škaredý
+vivo | živý
+nascondere | skryť
+cinque | päť
+l'ufficio | kancelária
+libero | voľný | slobodný
+il genere | druh | aj: rod
+occupare | obsadiť | occuparsi di = starať sa o
+la guerra | vojna
+la signorina | slečna
+quattro | štyri
+l'attimo | chvíľka
+il film | film
+il motivo | dôvod
+probabilmente | pravdepodobne
+divertente | zábavný
+l'arma | zbraň
+promettere | sľúbiť
+scegliere | vybrať si
+scrivere | písať
+preparare | pripraviť
+pieno | plný
+il libro | kniha
+la squadra | tím | družstvo
+il segreto | tajomstvo
+esatto | presný | presne
+il sole | slnko
+toccare | dotknúť sa
+preferire | uprednostniť | mať radšej
+la mente | myseľ
+il paio | pár | un paio di = pár
+il conto | účet
+il pezzo | kus
+santo | svätý
+colpire | udrieť | zasiahnuť
+rubare | kradnúť
+perfetto | dokonalý
+lontano | ďaleko
+il cane | pes
+l'ordine | poriadok | aj: rozkaz
+cadere | padnúť
+presentare | predstaviť
+spiegare | vysvetliť
+giovane | mladý
+sopra | nad | hore
+mentire | klamať
+scherzare | žartovať
+partire | odísť | odcestovať
+la pistola | pištoľ
+la notizia | správa | novinka
+l'inizio | začiatok
+permettere | dovoliť
+saltare | skákať
+facile | ľahký
+attento | pozorný | stai attento = daj pozor
+imparare | učiť sa
+vendere | predať
+la voce | hlas
+la fortuna | šťastie | náhoda
+umano | ľudský
+il matrimonio | svadba | aj: manželstvo
+il messaggio | správa
+duro | tvrdý
+la luce | svetlo
+interessare | zaujímať
+la cena | večera
+il genitore | rodič
+il fuoco | oheň
+là | tam
+proteggere | chrániť
+la causa | príčina
+la cura | starostlivosť | aj: liečba
+nero | čierny
+l'avvocato | právnik
+la vittima | obeť
+correre | bežať
+la situazione | situácia
+buongiorno | dobrý deň
+davanti | vpredu | davanti a = pred
+la sicurezza | bezpečnosť
+l'ospedale | nemocnica
+grosso | veľký | hrubý
+zitto | ticho | stai zitto = buď ticho
+offrire | ponúknuť | aj: pozvať (zaplatiť)
+il paese | krajina | aj: dedina
+l'attenzione | pozornosť
+il re | kráľ
+cattivo | zlý
+adorare | zbožňovať
+esistere | existovať
+creare | vytvoriť
+il presidente | prezident
+chiaro | jasný
+però | však
+aperto | otvorený
+l'idiota | idiot
+sognare | snívať
+ridere | smiať sa
+il milione | milión
+divertirsi | baviť sa
+la città | mesto
+il medico | lekár
+tranquillo | pokojný
+ringraziare | poďakovať
+raccontare | rozprávať | porozprávať
+il cliente | zákazník | klient
+il campo | pole | aj: ihrisko
+crescere | rásť
+buttare | hodiť | vyhodiť
+speciale | špeciálny
+la chiave | kľúč
+giurare | prisahať
+durante | počas
+l'uso | použitie
+ottenere | získať
+il cielo | nebo | obloha
+la legge | zákon
+la musica | hudba
+la bambina | dievčatko
+la giornata | deň | celý deň
+accadere | stať sa
+chiunque | ktokoľvek
+accettare | prijať
+la pace | mier | pokoj
+il bagno | kúpeľňa | aj: záchod
+l'informazione | informácia
+il gruppo | skupina
+dieci | desať
+la prigione | väzenie
+girare | otočiť | aj: točiť sa
+pazzo | blázon | bláznivý
+il fondo | dno | in fondo = vlastne
+solito | obvyklý | di solito = zvyčajne
+assolutamente | absolútne
+il futuro | budúcnosť
+il corso | kurz | aj: tok
+rompere | rozbiť
+il fatto | fakt | čin
+l'intenzione | úmysel
+distruggere | zničiť
+piuttosto | skôr | radšej
+fidarsi | dôverovať
+intero | celý
+semplice | jednoduchý
+l'aria | vzduch
+stupido | hlúpy
+combattere | bojovať
+la carta | papier | aj: karta
+il servizio | služba
+il viaggio | cesta | výlet
+il sistema | systém
+valere | mať hodnotu | vale la pena = stojí to za to
+contento | spokojný | rád
+scendere | zísť | vystúpiť
+bianco | biely
+la risposta | odpoveď
+la camera | izba | aj: komora
+l'incidente | nehoda
+veloce | rýchly
+giù | dole
+il poliziotto | policajt
+l'errore | chyba
+il capello | vlas | i capelli = vlasy
+scorso | minulý
+benissimo | výborne
+la nave | loď
+mostrare | ukázať
+il grado | stupeň
+il rapporto | vzťah | aj: správa
+qualunque | akýkoľvek
+l'onore | česť
+rosso | červený
+fra | medzi | aj: o (o chvíľu)
+baciare | bozkávať
+il cibo | jedlo
+benvenuto | vitaj
+la palla | lopta
+la verità | pravda
+il consiglio | rada
+riguardo a | ohľadom
+l'appuntamento | stretnutie | termín
+suonare | hrať (na nástroji) | aj: zvoniť
+ritornare | vrátiť sa
+il permesso | povolenie | permesso? = môžem?
+indossare | mať na sebe
+l'odio | nenávisť
+personale | osobný | aj: personál
+l'incontro | stretnutie
+la fretta | zhon | avere fretta = ponáhľať sa
+finalmente | konečne
+la morte | smrť
+la gamba | noha
+il diritto | právo
+fregare | oklamať | hovorovo
+americano | americký
+svegliare | zobudiť | svegliarsi = zobudiť sa
+la lettera | list | aj: písmeno
+la bocca | ústa
+l'effetto | účinok
+oltre | okrem | za
+alzare | zdvihnúť | alzarsi = vstať
+il dato | údaj
+la mattina | ráno
+il pubblico | publikum | aj: verejný
+il braccio | ruka | paža
+comportarsi | správať sa
+rovinare | pokaziť | zničiť
+normale | normálny
+lo studio | štúdium | aj: pracovňa
+temere | báť sa
+il Natale | Vianoce
+circa | asi | približne
+la sala | sála
+gentile | milý | zdvorilý
+sistemare | upratať | vyriešiť
+ovviamente | samozrejme
+l'aereo | lietadlo
+carino | roztomilý | pekný
+contare | počítať
+vestire | obliecť | vestirsi = obliecť sa
+la scena | scéna
+considerare | zvážiť
+nascere | narodiť sa
+il programma | program
+generale | všeobecný
+risolvere | vyriešiť
+perdonare | odpustiť
+convincere | presvedčiť
+la regola | pravidlo
+assicurare | uistiť | aj: poistiť
+povero | chudobný | úbohý
+simile | podobný
+dolce | sladký
+paziente | trpezlivý | aj: pacient
+calmare | upokojiť
+la spalla | rameno
+la ricerca | výskum | aj: hľadanie
+il vestito | šaty | oblek
+raggiungere | dosiahnuť | dobehnúť
+soltanto | iba
+la relazione | vzťah
+scommettere | staviť sa
+insegnare | učiť | niekoho
+incredibile | neuveriteľný
+caldo | teplý | aj: teplo
+la lista | zoznam
+il centro | centrum | stred
+terribile | hrozný
+freddo | studený | aj: zima
+ferire | zraniť
+riguardare | týkať sa
+costruire | stavať
+lo zio | strýko
+il rispetto | rešpekt
+la pena | trest | aj: ľútosť
+il cavallo | kôň
+la questione | otázka | záležitosť
+il dolore | bolesť
+oppure | alebo
+completamente | úplne
+arrabbiarsi | nahnevať sa
+richiedere | požiadať | vyžadovať
+avvicinarsi | priblížiť sa
+la canzone | pieseň
+spesso | často
+riportare | priniesť späť
+ormai | už | teraz už
+pericoloso | nebezpečný
+il peccato | hriech | che peccato = to je škoda
+semplicemente | jednoducho
+riprendere | znova začať | aj: natočiť
+la specie | druh
+unito | zjednotený
+cantare | spievať
+mille | tisíc
+il contatto | kontakt
+la compagnia | spoločnosť
+l'aspetto | vzhľad
+la posizione | pozícia
+sveglio | hore | bdelý
+il guaio | problém | malér
+interessante | zaujímavý
+bisognare | byť treba | bisogna = treba
+ammettere | priznať
+notare | všimnúť si
+salire | vystúpiť hore | nastúpiť
+il segno | znak | znamenie
+tagliare | rezať | strihať
+invitare | pozvať
+la base | základ
+l'occhiata | pohľad | dare un'occhiata = pozrieť sa
+il biglietto | lístok
+addio | zbohom
+odiare | nenávidieť
+la linea | čiara | aj: linka
+sorpreso | prekvapený
+camminare | kráčať
+il testimone | svedok
+l'animale | zviera
+la decisione | rozhodnutie
+terzo | tretí
+il cervello | mozog
+interno | vnútorný
+peggio | horšie
+il soldato | vojak
+addosso | na sebe
+la zona | oblasť
+il negozio | obchod
+la nonna | babka
+trasferirsi | presťahovať sa
+evitare | vyhnúť sa
+la salute | zdravie | salute! = na zdravie!
+riconoscere | spoznať
+la realtà | realita
+spaventare | vystrašiť
+la fame | hlad
+il luogo | miesto
+affrontare | čeliť
+il proposito | úmysel | a proposito = mimochodom
+il ritardo | meškanie
+necessario | potrebný
+mantenere | udržať
+impossibile | nemožný
+l'episodio | epizóda
+il casino | neporiadok | hovorovo
+l'appartamento | byt
+abbandonare | opustiť
+il bar | kaviareň | bar
+stanco | unavený
+battere | biť | aj: poraziť
+l'anima | duša
+presente | prítomný
+la lezione | lekcia | hodina
+l'attacco | útok
+liberare | oslobodiť
+precedente | predchádzajúci
+arrestare | zatknúť
+rilassarsi | oddýchnuť si
+il compleanno | narodeniny
+la visita | návšteva
+la serata | večer | večierok
+dimostrare | dokázať
+intorno | okolo
+il video | video
+coinvolgere | zapojiť
+lo spazio | priestor | aj: vesmír
+ammazzare | zabiť | hovorovo
+il documento | doklad | dokument
+il coraggio | odvaha
+il pranzo | obed
+sette | sedem
+reale | skutočný | aj: kráľovský
+inglese | anglický | aj: angličtina
+il denaro | peniaze
+tale | taký
+bloccare | zablokovať
+il nemico | nepriateľ
+triste | smutný
+il livello | úroveň
+unire | spojiť
+sicuramente | určite
+la birra | pivo
+il rischio | riziko
+sbrigarsi | ponáhľať sa
+il cellulare | mobil
+la chiesa | kostol
+basso | nízky
+il cambio | zmena | aj: výmena
+otto | osem
+pulire | čistiť | upratovať
+rivedere | znova vidieť
+la forma | tvar | aj: forma
+la fronte | čelo
+attaccare | zaútočiť | aj: prilepiť
+il vento | vietor
+meraviglioso | nádherný
+la scarpa | topánka
+desiderare | túžiť | priať si
+il pericolo | nebezpečenstvo
+la tv | televízia
+malato | chorý
+finto | falošný
+l'azione | čin | akcia
+l'occasione | príležitosť
+soffrire | trpieť
+il ballo | tanec | ples
+la borsa | taška | kabelka
+il mare | more
+intelligente | inteligentný
+il silenzio | ticho
+la calma | pokoj
+organizzare | zorganizovať
+il professore | profesor | učiteľ
+il passato | minulosť
+bruciare | horieť | spáliť
+il direttore | riaditeľ
+assumere | zamestnať | aj: prevziať
+la stella | hviezda
+altrimenti | inak
+l'esercito | armáda
+il nonno | dedko
+disturbare | rušiť
+ripetere | zopakovať
+spingere | tlačiť
+spostare | presunúť
+il regalo | darček
+ordinare | objednať | aj: prikázať
+né | ani
+impazzire | zblázniť sa
+peggiore | horší
+stamattina | dnes ráno
+il test | test
+il progetto | projekt
+accompagnare | sprevádzať
+la metro | metro
+l'albero | strom
+il computer | počítač
+il governo | vláda
+il codice | kód
+gestire | riadiť | zvládať
+superare | prekonať | aj: zložiť (skúšku)
+entro | do | v rámci (entro venerdì)
+l'oro | zlato
+il muro | múr | stena
+maggiore | väčší | starší
+il lato | strana | bok
+la fila | rad
+il dito | prst
+il risultato | výsledok
+il dubbio | pochybnosť
+lo spettacolo | predstavenie
+il tavolo | stôl
+meritare | zaslúžiť si
+la speranza | nádej
+dunque | teda
+l'operazione | operácia
+la cucina | kuchyňa
+infatti | totiž | naozaj
+l'esempio | príklad
+buonanotte | dobrú noc
+firmare | podpísať
+chiuso | zatvorený
+tentare | pokúsiť sa
+certamente | určite
+fortunato | šťastný | mať šťastie
+sorridere | usmievať sa
+ballare | tancovať
+la traccia | stopa
+guadagnare | zarobiť
+ovunque | všade
+ricco | bohatý
+il volo | let
+la regina | kráľovná
+il processo | proces | súdny
+responsabile | zodpovedný
+l'immagine | obraz | obrázok
+il giudice | sudca
+costringere | prinútiť
+la finestra | okno
+stanotte | dnes v noci
+il compito | úloha
+vuoto | prázdny
+la possibilità | možnosť
+supporre | predpokladať
+affatto | vôbec | non affatto = vôbec nie
+discutere | diskutovať | aj: hádať sa
+la barca | čln | loď
+la classe | trieda
+studiare | študovať | učiť sa
+la differenza | rozdiel
+la stagione | ročné obdobie | sezóna
+sposato | ženatý | vydatá
+massimo | najväčší | maximálny
+incinta | tehotná
+il locale | podnik | aj: miestny
+comune | spoločný | aj: obec
+l'accusa | obvinenie
+il pensiero | myšlienka
+il desiderio | túžba | želanie
+sinistro | ľavý | a sinistra = vľavo
+apprezzare | oceniť
+cancellare | vymazať | zrušiť
+il treno | vlak
+il fiore | kvet
+perciò | preto
+la banca | banka
+il vino | víno
+orribile | strašný
+urlare | kričať
+enorme | obrovský
+il compagno | spoločník | aj: spolužiak
+parecchio | dosť veľa
+ubriaco | opitý
+sopportare | zniesť | vydržať
+indovinare | uhádnuť
+falso | falošný
+tradire | zradiť
+il segnale | signál
+la carne | mäso
+il colore | farba
+il discorso | reč | prejav
+volare | letieť
+l'energia | energia
+la pelle | koža
+il pesce | ryba
+l'offerta | ponuka
+la luna | mesiac | na oblohe
+attraverso | cez
+l'esperienza | skúsenosť
+l'eroe | hrdina
+l'arte | umenie
+l'ospite | hosť
+l'hotel | hotel
+lo spirito | duch
+respirare | dýchať
+il pianeta | planéta
+la pressione | tlak
+il pomeriggio | popoludnie
+il merito | zásluha
+la scatola | krabica
+salutare | pozdraviť
+la mossa | ťah | pohyb
+innocente | nevinný
+il collega | kolega
+il giornale | noviny
+allontanarsi | vzdialiť sa
+beccare | chytiť | hovorovo
+il prezzo | cena
+destro | pravý | a destra = vpravo
+la condizione | podmienka | stav
+licenziare | prepustiť | z práce
+il cerchio | kruh
+l'edificio | budova
+il membro | člen
+colpevole | vinný
+grave | vážny
+arrivederci | dovidenia
+il periodo | obdobie
+il caffè | káva
+completo | úplný
+la coppia | pár | dvojica
+l'indirizzo | adresa
+il sogno | sen
+il nord | sever
+il rumore | hluk
+la riunione | porada | stretnutie
+il gatto | mačka
+raccogliere | zbierať
+il maestro | učiteľ | majster
+il sospetto | podozrenie
+congratulazioni | gratulujem
+il ristorante | reštaurácia
+litigare | hádať sa
+la radio | rádio
+sorprendere | prekvapiť
+impegnarsi | snažiť sa | zaviazať sa
+la zia | teta
+l'interesse | záujem
+la difesa | obrana
+l'anello | prsteň
+il turno | rad | zmena (v práci)
+l'esame | skúška
+trasformare | premeniť
+francese | francúzsky | aj: francúzština
+legare | zviazať
+inutile | zbytočný
+la guida | sprievodca | aj: vedenie (auta)
+legale | legálny | právny
+bellissimo | prekrásny
+innamorarsi | zamilovať sa
+calmo | pokojný
+soprattutto | najmä
+la medicina | liek | aj: medicína
+il passaggio | priechod | aj: odvoz
+fuggire | utiecť
+la lingua | jazyk
+l'obiettivo | cieľ
+il sentimento | cit
+verde | zelený
+russo | ruský | aj: ruština
+coprire | zakryť
+accendere | zapnúť | zapáliť
+il contrario | opak
+appartenere | patriť
+la malattia | choroba
+la battaglia | bitka
+il dettaglio | detail
+utile | užitočný
+proporre | navrhnúť
+famoso | slávny
+dipendere | závisieť
+picchiare | biť
+la stazione | stanica
+l'emergenza | núdzová situácia
+l'opera | dielo | aj: opera
+onesto | čestný | úprimný
+la telecamera | kamera
+debole | slabý
+la bugia | lož
+sporco | špinavý
+avvertire | varovať | upozorniť
+il sud | juh
+nervoso | nervózny
+inoltre | okrem toho
+il torto | krivda | avere torto = nemať pravdu
+profondo | hlboký
+il destino | osud
+accusare | obviniť
+l'odore | vôňa | pach
+scomparire | zmiznúť
+il dente | zub
+matto | blázon
+lo scopo | účel
+naturalmente | prirodzene
+inventare | vymyslieť
+abitare | bývať
+la colazione | raňajky
+la carriera | kariéra
+la scala | schody | aj: rebrík
+causare | spôsobiť
+il suono | zvuk
+il collo | krk
+lo studente | študent
+la fiducia | dôvera
+il peso | váha
+registrare | nahrať | zaregistrovať
+ritrovare | znova nájsť
+inviare | poslať
+preoccupato | ustarostený
+gettare | hodiť
+contattare | kontaktovať
+il quartiere | štvrť
+rifiutare | odmietnuť
+la metà | polovica
+nove | deväť
+il furgone | dodávka
+l'isola | ostrov
+arrabbiato | nahnevaný
+condividere | zdieľať
+improvviso | náhly | all'improvviso = zrazu
+la memoria | pamäť
+superiore | vyšší | horný
+ritirare | vyzdvihnúť | stiahnuť
+blu | modrý
+assurdo | absurdný
+minimo | najmenší | minimálny
+la sensazione | pocit
+il coltello | nôž
+la pausa | prestávka
+tranne | okrem
+il nipote | vnuk | aj: synovec
+particolare | zvláštny | konkrétny
+rischiare | riskovať
+votare | voliť
+militare | vojenský
+la giustizia | spravodlivosť
+concentrarsi | sústrediť sa
+magnifico | nádherný
+immediatamente | okamžite
+la pagina | strana | v knihe
+la telefonata | telefonát
+costare | stáť | o cene
+doppio | dvojitý
+abbassare | znížiť
+agire | konať
+la vacanza | dovolenka
+cacciare | vyhnať | aj: loviť
+il valore | hodnota
+capace | schopný
+il fianco | bok
+principale | hlavný
+lavare | umyť
+il termine | výraz | aj: koniec, lehota
+praticamente | prakticky
+voltare | otočiť
+l'osso | kosť
+il naso | nos
+la bottiglia | fľaša
+accanto | vedľa
+ovvio | zrejmý
+l'uccello | vták
+la minaccia | hrozba
+l'attore | herec
+riferire | oznámiť
+il buco | diera
+arrendersi | vzdať sa
+persino | dokonca
+breve | krátky
+il taglio | strih | rez
+nudo | nahý
+fingere | predstierať
+la faccenda | záležitosť
+difendere | brániť
+l'assistente | asistent
+il buio | tma
+fidanzato | zasnúbený | aj: snúbenec
+la conoscenza | vedomosť | aj: známosť
+la soluzione | riešenie
+la mostra | výstava
+festeggiare | oslavovať
+il premio | cena | odmena
+il pugno | päsť | úder päsťou
+il piatto | tanier | aj: jedlo
+godere | užívať si
+riposare | odpočívať
+maledetto | prekliaty
+la natura | príroda
+l'evento | udalosť
+tedesco | nemecký | aj: nemčina
+la perdita | strata
+potente | mocný
+dichiarare | vyhlásiť
+interrompere | prerušiť
+procedere | pokračovať
+catturare | chytiť | zajať
+il bicchiere | pohár
+l'angolo | roh
+il bordo | okraj | a bordo = na palube
+anzi | naopak | dokonca
+uguale | rovnaký
+sbagliato | nesprávny
+l'accesso | prístup
+resistere | odolať
+il fiume | rieka
+fissare | upevniť | aj: dohodnúť
+divorziare | rozviesť sa
+impedire | zabrániť
+sparire | zmiznúť
+la conversazione | rozhovor
+la montagna | hora
+sincero | úprimný
+centrale | centrálny
+la magia | kúzlo
+l'insegnante | učiteľ
+la teoria | teória
+ridicolo | smiešny
+lo stile | štýl
+trattenere | zadržať
+l'uovo | vajce | množné číslo: le uova
+il ponte | most
+il limite | hranica | limit
+fumare | fajčiť
+sostenere | podporovať | tvrdiť
+l'atto | čin | aj: dejstvo
+sopravvivere | prežiť
+l'oggetto | predmet
+splendido | nádherný
+attraversare | prejsť cez
+la fede | viera
+finale | konečný | aj: finále
+la campagna | vidiek | aj: kampaň
+la politica | politika
+pessimo | veľmi zlý
+i pantaloni | nohavice
+l'area | oblasť
+accorgersi | všimnúť si
+possedere | vlastniť
+la paga | plat
+ultimamente | v poslednom čase
+confermare | potvrdiť
+l'estate | leto
+il bugiardo | klamár
+sospettare | podozrievať
+lanciare | hodiť | aj: spustiť
+la pratica | prax
+il ladro | zlodej
+diretto | priamy
+lottare | bojovať
+l'azienda | firma
+ricominciare | začať odznova
+il mercato | trh
+positivo | pozitívny
+l'articolo | článok
+il debito | dlh
+nazionale | národný
+la ragazzina | dievčatko
+identificare | identifikovať
+condurre | viesť
+ognuno | každý
+suggerire | navrhnúť
+la pista | dráha | aj: stopa
+i media | médiá
+sprecare | premárniť
+il taxi | taxík
+il villaggio | dedina
+l'ala | krídlo
+naturale | prirodzený
+collegare | spojiť
+fisico | fyzický
+lo sguardo | pohľad
+il latte | mlieko
+fallire | zlyhať
+complicato | komplikovaný
+cinese | čínsky | aj: čínština
+la principessa | princezná
+la schiena | chrbát
+il parco | park
+il palazzo | palác | aj: bytový dom
+il sindaco | starosta
+informare | informovať
+nonostante | napriek
+la bellezza | krása
+recuperare | získať späť | dobehnúť
+la promessa | sľub
+dritto | rovný | rovno
+l'orologio | hodinky | hodiny
+preciso | presný
+chiaramente | jasne
+straordinario | mimoriadny
+l'importanza | dôležitosť
+spegnere | vypnúť | zhasnúť
+osservare | pozorovať
+osare | odvážiť sa
+sbattere | buchnúť | tresknúť
+il motore | motor
+il movimento | pohyb
+la rosa | ruža
+la gara | súťaž | preteky
+minacciare | vyhrážať sa
+antico | starobylý
+buonasera | dobrý večer
+viaggiare | cestovať
+mollare | pustiť | vzdať
+decisamente | rozhodne
+rotto | pokazený | zlomený
+la pianta | rastlina
+il tetto | strecha
+il cappello | klobúk
+tradurre | preložiť
+l'erba | tráva
+orgoglioso | hrdý
+il secolo | storočie
+il socio | spoločník | člen
+eliminare | odstrániť
+la pietra | kameň
+la maniera | spôsob
+rinunciare | vzdať sa
+il ghiaccio | ľad
+esagerare | preháňať
+il popolo | ľud | národ
+il padrone | majiteľ
+la distanza | vzdialenosť
+lieto | rád | potešený
+migliorare | zlepšiť
+pesante | ťažký | o váhe
+giudicare | súdiť
+la spesa | nákup | výdavok
+l'opinione | názor
+dubitare | pochybovať
+comprendere | pochopiť
+il chilometro | kilometer
+l'amante | milenec
+la fonte | zdroj
+ignorare | ignorovať
+il talento | talent
+rispettare | rešpektovať
+curare | liečiť | starať sa
+il giardino | záhrada
+eppure | a predsa
+frequentare | navštevovať | stretávať sa s
+largo | široký
+la spiaggia | pláž
+richiamare | zavolať späť
+il cugino | bratranec
+ritenere | považovať
+innamorato | zamilovaný
+la doccia | sprcha
+rappresentare | predstavovať
+il migliaio | tisícka
+il camion | nákladné auto
+il trucco | trik | aj: make-up
+combinare | kombinovať | stvárať
+l'altezza | výška
+il fucile | puška
+il ruolo | úloha | rola
+l'universo | vesmír
+la vittoria | víťazstvo
+l'adulto | dospelý
+la creatura | tvor
+la sigaretta | cigareta
+purtroppo | bohužiaľ
+partecipare | zúčastniť sa
+confondere | zmiasť
+cieco | slepý
+spezzare | zlomiť
+indicare | ukázať | označiť
+direttamente | priamo
+rintracciare | vystopovať
+cento | sto
+seriamente | vážne
+il genio | génius
+la corrente | prúd | aj: elektrina
+familiare | rodinný | aj: známy
+il proprietario | majiteľ
+l'allarme | poplach
+il maschio | muž | samec
+il funerale | pohreb
+risparmiare | ušetriť
+la copia | kópia
+la direzione | smer | aj: vedenie
+restituire | vrátiť
+l'infermiera | zdravotná sestra
+sconosciuto | neznámy
+scordare | zabudnúť
+l'età | vek
+il sito | web | aj: miesto
+il cinema | kino
+il sabato | sobota
+il viso | tvár
+indagare | vyšetrovať
+recente | nedávny
+privato | súkromný
+internet | internet
+il cancro | rakovina
+adatto | vhodný
+il fumo | dym
+cucinare | variť
+la società | spoločnosť
+fresco | čerstvý | aj: chladný
+il maiale | prasa | aj: bravčové
+civile | občiansky
+assegnare | prideliť
+pulito | čistý
+perfettamente | dokonale
+esplodere | vybuchnúť
+l'autobus | autobus
+la porta | dvere
+la pillola | tabletka
+la fuga | útek
+mordere | hrýzť
+contenere | obsahovať
+il ministro | minister
+il bosco | les
+il liceo | gymnázium
+l'artista | umelec
+sfuggire | uniknúť
+noioso | nudný
+il giornalista | novinár
+aggiungere | pridať
+zero | nula
+l'incendio | požiar
+il cambiamento | zmena
+sociale | spoločenský | sociálny
+il ginocchio | koleno
+il carico | náklad
+dirigere | riadiť
+coraggioso | odvážny
+velocemente | rýchlo
+il tentativo | pokus
+la domenica | nedeľa
+durare | trvať
+il paradiso | raj
+la rabbia | hnev
+l'impegno | záväzok | úsilie
+definire | definovať
+sano | zdravý
+la nota | poznámka | aj: tón
+il respiro | dych
+la tasca | vrecko
+accomodarsi | posadiť sa | si accomodi = posaďte sa
+scaricare | stiahnuť | vyložiť
+la violenza | násilie
+l'amicizia | priateľstvo
+la giacca | sako | bunda
+delizioso | lahodný
+la lotta | boj
+la libertà | sloboda
+il centinaio | stovka
+deludere | sklamať
+la nazione | národ
+nascosto | skrytý
+l'esperto | odborník
+vomitare | zvracať
+spaventato | vystrašený
+esterno | vonkajší
+tantissimo | veľmi veľa
+l'ombra | tieň
+guarire | uzdraviť sa
+la presenza | prítomnosť
+la rete | sieť
+la valigia | kufor
+la taglia | veľkosť | oblečenia
+salvo | v bezpečí | aj: okrem
+passeggiare | prechádzať sa
+l'incubo | nočná mora
+folle | šialený
+gratis | zadarmo
+il miracolo | zázrak
+badare | dávať pozor | starať sa
+la dichiarazione | vyhlásenie
+il pilota | pilot
+confessare | priznať sa
+il partner | partner
+il prodotto | výrobok
+puro | čistý
+il mattino | ráno
+negativo | negatívny
+il quadro | obraz
+la versione | verzia
+la conseguenza | následok
+il personaggio | postava
+magico | čarovný
+dividere | rozdeliť
+il modello | model
+il parente | príbuzný
+il disastro | katastrofa
+negare | poprieť
+oscuro | temný
+apparire | objaviť sa
+il gusto | chuť
+la vendita | predaj
+piantare | zasadiť | aj: nechať (niekoho)
+occupato | obsadený | zaneprázdnený
+romantico | romantický
+l'albergo | hotel
+il costume | kostým | aj: plavky
+il confronto | porovnanie
+aumentare | zvýšiť
+geloso | žiarlivý
+lamentarsi | sťažovať sa
+domattina | zajtra ráno
+indiano | indický
+il credito | úver
+rifare | znova urobiť
+la protezione | ochrana
+l'aeroporto | letisko
+il sale | soľ
+il quarto | štvrtina | aj: štvrtý
+il legame | puto
+il prestito | pôžička
+l'est | východ
+il costo | cena | náklady
+fornire | dodať | poskytnúť
+trascinare | ťahať
+il fastidio | obťažovanie | dare fastidio = vadiť
+la terapia | terapia
+la banda | gang | aj: kapela
+il filo | niť | drôt
+la pizza | pizza
+la gioia | radosť
+il danno | škoda
+avvisare | upozorniť | dať vedieť
+comodo | pohodlný
+la scienza | veda
+il commesso | predavač
+il dono | dar
+stabilire | stanoviť
+l'esplosione | výbuch
+il titolo | názov | titul
+procurare | zaobstarať
+la Francia | Francúzsko
+vergognarsi | hanbiť sa
+il confine | hranica
+Roma | Rím
+l'ambulanza | sanitka
+imbarazzante | trápny
+dappertutto | všade
+il tè | čaj
+il cittadino | občan
+l'arrivo | príchod
+finora | doteraz
+il gas | plyn
+il pavimento | podlaha
+la gola | hrdlo
+il comportamento | správanie
+l'agenzia | agentúra
+italiano | taliansky | aj: taliančina
+il patto | dohoda
+scemo | hlúpy
+la polvere | prach
+garantire | zaručiť
+inseguire | prenasledovať
+la camicia | košeľa
+riempire | naplniť
+realizzare | uskutočniť
+la moto | motorka
+il vantaggio | výhoda
+preferito | obľúbený
+il giocatore | hráč
+il pane | chlieb
+appunto | práve | presne
+totale | celkový
+affascinante | očarujúci
+il soccorso | pomoc | pronto soccorso = pohotovosť
+la tazza | šálka
+l'intervento | zásah | aj: operácia
+scattare | cvaknúť | scattare una foto = odfotiť
+disgustoso | odporný
+il chilo | kilo
+la puzza | smrad
+violento | násilný
+adorabile | rozkošný
+la crisi | kríza
+dipingere | maľovať
+l'Inghilterra | Anglicko
+riavere | dostať späť
+gelare | mrznúť
+il materiale | materiál
+l'argomento | téma
+scientifico | vedecký
+l'orecchio | ucho
+il terreno | pozemok | pôda
+il weekend | víkend
+lo scherzo | žart
+la visione | videnie
+basare | zakladať
+abituarsi | zvyknúť si
+il traffico | doprava | premávka
+separare | oddeliť
+il raggio | lúč
+originale | pôvodný
+la sterlina | libra
+la corda | lano
+l'urlo | výkrik
+il divano | pohovka
+pazzesco | šialený
+la funzione | funkcia
+il rifiuto | odmietnutie | i rifiuti = odpad
+il teatro | divadlo
+la scrivania | písací stôl
+il parcheggio | parkovisko
+la spiegazione | vysvetlenie
+comunicare | komunikovať
+il lago | jazero
+il professionista | profesionál
+il riposo | odpočinok
+la commissione | komisia
+l'emozione | emócia
+reggere | udržať
+scambiare | vymeniť
+la pioggia | dážď
+la tenda | stan | aj: záves
+lo stomaco | žalúdok
+il topo | myš
+l'ingresso | vchod
+singolo | jednotlivý
+il formaggio | syr
+l'analisi | analýza
+includere | zahŕňať
+la risorsa | zdroj
+facilmente | ľahko
+sufficiente | dostatočný
+riflettere | premýšľať | aj: odrážať
+attorno | okolo
+il miglio | míľa
+il corridoio | chodba
+investire | investovať | aj: zraziť (autom)
+la tavola | stôl | doska
+l'orario | rozvrh | cestovný poriadok
+neppure | ani
+la piscina | bazén
+la moda | móda
+lento | pomalý
+reagire | reagovať
+provocare | vyprovokovať | spôsobiť
+prezioso | vzácny
+ingannare | oklamať
+curioso | zvedavý
+rientrare | vrátiť sa
+compiere | vykonať | compiere gli anni = mať narodeniny
+il concerto | koncert
+assomigliare | podobať sa
+buffo | smiešny
+solamente | iba
+chissà | ktovie
+la fase | fáza
+il magazzino | sklad
+conosciuto | známy
+specialmente | najmä
+armato | ozbrojený
+rallentare | spomaliť
+descrivere | opísať
+illegale | nelegálny
+concedere | povoliť | udeliť
+tuttavia | avšak
+il virus | vírus
+giapponese | japonský | aj: japončina
+la pensione | dôchodok | aj: penzión
+strappare | roztrhnúť | vytrhnúť
+infilare | vložiť | navliecť
+stretto | úzky | tesný
+la punta | hrot | špička
+nel frattempo | medzitým
+il divertimento | zábava
+la fiamma | plameň
+il calcio | futbal | aj: kop
+l'affitto | nájom
+profumare | voňať
+il registro | register
+la neve | sneh
+la consegna | doručenie
+elettrico | elektrický
+scavare | kopať
+il castello | hrad
+la discussione | diskusia | hádka
+il mucchio | kopa
+il prete | kňaz
+l'impressione | dojem
+fiero | hrdý
+la morale | morálka | aj: ponaučenie
+la mappa | mapa
+gli occhiali | okuliare
+l'orso | medveď
+la clinica | klinika
+il grido | výkrik
+disponibile | dostupný | aj: ochotný
+la firma | podpis
+il disco | disk | platňa
+i contanti | hotovosť
+la lana | vlna
+la frase | veta
+attirare | priťahovať
+punire | potrestať
+giallo | žltý
+la spazzatura | odpadky
+la fattoria | farma
+la reazione | reakcia
+insistere | trvať na
+l'assicurazione | poistenie
+il panico | panika
+prestare | požičať | niekomu
+eccellente | výborný
+la tecnologia | technológia
+il petto | hruď
+peggiorare | zhoršiť sa
+il sonno | spánok | avere sonno = byť ospalý
+la ruota | koleso
+grasso | tučný | aj: tuk
+allenarsi | trénovať
+concludere | ukončiť
+il panino | sendvič
+la maglietta | tričko
+annullare | zrušiť
+la custodia | úschova | aj: puzdro
+la coperta | deka
+il disegno | kresba | aj: plán
+l'epoca | doba | éra
+leggero | ľahký
+la rivista | časopis
+correggere | opraviť
+perfino | dokonca
+lentamente | pomaly
+disperato | zúfalý
+la vergogna | hanba
+la fabbrica | továreň
+lo specchio | zrkadlo
+la pazienza | trpezlivosť
+esaminare | preskúmať
+politico | politický | aj: politik
+spedire | poslať | poštou
+circondare | obklopiť
+la cima | vrchol
+la struttura | štruktúra
+a malapena | sotva
+sostituire | nahradiť
+rimuovere | odstrániť
+la tempesta | búrka
+la foresta | les
+pari | rovnaký | aj: párny
+il farmaco | liek
+la passione | vášeň
+il voto | známka | aj: hlas (voľby)
+il complimento | kompliment
+l'istruzione | vzdelanie | aj: pokyn
+l'esperimento | pokus
+l'autista | vodič
+augurare | priať | niekomu
+l'anticipo | záloha | in anticipo = vopred
+inserire | vložiť
+la follia | šialenstvo
+anziano | starší | aj: senior
+lo sbaglio | chyba
+il profilo | profil
+nuotare | plávať
+regalare | darovať
+l'alba | úsvit
+probabile | pravdepodobný
+previsto | plánovaný | predpokladaný
+lo scrittore | spisovateľ
+chimico | chemický
+la scimmia | opica
+la sciocchezza | hlúposť
+la coincidenza | náhoda | aj: prípoj
+il miliardo | miliarda
+visitare | navštíviť
+il nastro | páska
+la comunicazione | komunikácia
+l'università | univerzita
+spagnolo | španielsky | aj: španielčina
+l'opzione | možnosť
+la pietà | súcit | ľútosť
+brindare | pripiť si
+brillante | žiarivý | skvelý
+l'ascensore | výťah
+l'ovest | západ
+provenire | pochádzať
+personalmente | osobne
+assistere | asistovať | byť svedkom
+premere | stlačiť
+la mezzanotte | polnoc
+sollevare | zdvihnúť
+il supporto | podpora
+l'invitato | hosť | pozvaný
+lo scambio | výmena
+il vetro | sklo
+l'istante | okamih
+lo zucchero | cukor
+l'onda | vlna
+la cassa | pokladňa | aj: debna
+la lacrima | slza
+sconfiggere | poraziť
+il soggetto | subjekt | téma
+totalmente | úplne
+utilizzare | využiť
+la registrazione | nahrávka | registrácia
+il labbro | pera
+stringere | stisnúť
+la mancanza | nedostatok
+pentirsi | ľutovať
+il blocco | blok
+la fotografia | fotografia
+il ferro | železo
+la figura | postava | obrázok
+il metodo | metóda
+il mistero | záhada
+la conferenza | konferencia
+gridare | kričať
+staccare | odpojiť | aj: vypnúť (z práce)
+il deserto | púšť
+il giudizio | úsudok | aj: rozsudok
+la sfida | výzva
+percorrere | prejsť | trasu
+lo champagne | šampanské
+la sezione | oddiel | sekcia
+l'incarico | úloha | poverenie
+l'ambiente | prostredie
+vario | rôzny
+il canale | kanál
+recitare | hrať | divadlo
+la misura | miera | veľkosť
+spaventoso | strašidelný
+il reparto | oddelenie
+lo sforzo | úsilie
+l'oceano | oceán
+eseguire | vykonať
+abbracciare | objať
+il diario | denník
+la coscienza | svedomie | vedomie
+bussare | klopať
+l'opportunità | príležitosť
+attendere | čakať
+l'organizzazione | organizácia
+il diamante | diamant
+mentale | duševný
+l'attività | činnosť
+piacevole | príjemný
+trascorrere | stráviť | čas
+convenire | oplatiť sa
+l'unità | jednotka
+il tratto | úsek | črta
+sacro | posvätný
+la penna | pero
+professionale | profesionálny
+la poesia | báseň | poézia
+dedicare | venovať
+sinceramente | úprimne
+infinito | nekonečný
+assaggiare | ochutnať
+la punizione | trest
+autorizzare | povoliť
+l'Europa | Európa
+il portafoglio | peňaženka
+l'avventura | dobrodružstvo
+domestico | domáci
+la cintura | opasok
+il palco | pódium
+addormentarsi | zaspať
+costoso | drahý
+crudele | krutý
+la responsabilità | zodpovednosť
+presumere | predpokladať
+raro | vzácny
+lo strumento | nástroj
+la circostanza | okolnosť
+la mela | jablko
+il significato | význam
+la mosca | mucha
+il dipendente | zamestnanec
+la grazia | milosť | pôvab
+il pelo | srsť
+il settore | odvetvie
+il centesimo | cent
+la nascita | narodenie
+l'uniforme | uniforma
+corto | krátky
+la meraviglia | div | zázrak
+appoggiare | oprieť | podporiť
+approvare | schváliť
+telefonare | telefonovať
+l'influenza | vplyv | aj: chrípka
+la procedura | postup
+nato | narodený
+il tatuaggio | tetovanie
+svenire | omdlieť
+nobile | ušľachtilý
+il progresso | pokrok
+perduto | stratený
+lo sport | šport
+condannare | odsúdiť
+sfortunatamente | žiaľ
+la televisione | televízia
+obbligare | prinútiť
+onestamente | úprimne
+grato | vďačný
+minore | menší | mladší
+il pasto | jedlo | chod
+analizzare | analyzovať
+la partenza | odchod | odlet
+la coda | chvost | aj: rad
+riparare | opraviť
+saggio | múdry
+l'alcol | alkohol
+ammirare | obdivovať
+un pochino | trošku
+mortale | smrteľný
+la palestra | posilňovňa | telocvičňa
+il colloquio | pohovor
+la biblioteca | knižnica
+furbo | prefíkaný
+stupendo | úžasný
+usato | použitý
+commerciale | obchodný
+la femmina | žena | samica
+la benzina | benzín
+la preghiera | modlitba
+donare | darovať
+la roccia | skala
+misterioso | záhadný
+conservare | uchovať
+collaborare | spolupracovať
+interessato | zaujímajúci sa
+il garage | garáž
+straniero | cudzí | aj: cudzinec
+il combattimento | boj
+scoppiare | vybuchnúť | prasknúť
+l'inverno | zima | ročné obdobie
+letteralmente | doslova
+il delitto | zločin
+la risata | smiech
+convinto | presvedčený
+il venerdì | piatok
+lo scienziato | vedec
+urgente | naliehavý
+piovere | pršať
+la dolcezza | sladkosť | nežnosť
+commettere | spáchať
+cenare | večerať
+la proprietà | majetok | vlastníctvo
+la reputazione | povesť
+l'armadio | skriňa
+il gioiello | šperk
+economico | lacný | aj: ekonomický
+il gesto | gesto
+produrre | vyrábať
+dodici | dvanásť
+il bimbo | bábätko | dieťatko
+il reato | trestný čin
+offeso | urazený
+fedele | verný
+candidarsi | kandidovať | uchádzať sa
+rimandare | odložiť
+giungere | doraziť
+la generazione | generácia
+affidare | zveriť
+atterrare | pristáť
+il cioccolato | čokoláda
+talmente | tak veľmi
+filmare | natáčať
+soffiare | fúkať
+la chiacchiera | klebeta | rozhovor
+la batteria | batéria | aj: bicie
+la tecnica | technika
+il bagaglio | batožina
+verificare | overiť
+la riserva | rezerva
+concentrato | sústredený
+l'umore | nálada
+prenotare | rezervovať
+l'olio | olej
+attivo | aktívny
+la valle | údolie
+l'abitudine | zvyk
+la fantasia | fantázia
+ufficialmente | oficiálne
+sospendere | pozastaviť
+simpatico | sympatický
+il vincitore | víťaz
+l'annuncio | oznámenie | inzerát
+eterno | večný
+l'imbarazzo | rozpaky
+online | online
+cedere | povoliť | ustúpiť
+porre | položiť | klásť
+l'impresa | podnik | aj: čin
+l'agio | pohodlie | a proprio agio = vo svojej koži
+l'intervista | rozhovor | interview
+il guadagno | zisk
+pubblicare | uverejniť
+aggiustare | opraviť
+l'elezione | voľby
+chiarire | objasniť
+il biscotto | sušienka
+delicato | jemný | citlivý
+spendere | minúť | peniaze
+sanguinare | krvácať
+il mobile | kus nábytku | aj: pohyblivý
+incolpare | obviniť
+popolare | obľúbený | ľudový
+corrispondere | zodpovedať
+rivolgersi | obrátiť sa na
+la tragedia | tragédia
+il legno | drevo
+disegnare | kresliť
+l'abito | šaty | oblek
+la patata | zemiak
+la busta | obálka | aj: taška
+il tappeto | koberec
+il pacco | balík
+la resistenza | odpor
+afferrare | chytiť
+estremamente | mimoriadne
+valido | platný
+il fegato | pečeň
+escludere | vylúčiť
+il succo | džús
+la scoperta | objav
+la bambola | bábika
+trasmettere | vysielať | preniesť
+la cifra | číslica | suma
+operare | operovať | pôsobiť
+esprimere | vyjadriť
+il collegamento | spojenie
+complesso | zložitý
+il dispositivo | zariadenie
+potenziale | potenciálny
+svelto | rýchly | čulý
+la disposizione | dispozícia | a disposizione = k dispozícii
+l'allenamento | tréning
+il leone | lev
+il golf | golf
+proseguire | pokračovať
+il tono | tón
+spettare | patriť | prislúchať
+trasportare | prepraviť
+intanto | medzitým
+la scommessa | stávka
+crollare | zrútiť sa
+la massa | masa
+nominare | menovať
+il cucciolo | šteňa | mláďa
+generoso | štedrý
+geniale | geniálny
+il gentiluomo | džentlmen
+il produttore | výrobca | producent
+l'alternativa | alternatíva
+risultare | ukázať sa
+avanzare | postupovať
+lassù | tam hore
+la tradizione | tradícia
+il preside | riaditeľ | školy
+eccezionale | výnimočný
+il passeggero | cestujúci
+attraente | príťažlivý
+soddisfare | uspokojiť
+aggiornare | aktualizovať
+elegante | elegantný
+la febbre | horúčka
+le patatine | čipsy | hranolky
+il tecnico | technik
+le mutande | spodky
+la vasca | vaňa
+la macchia | škvrna
+la moneta | minca
+offendere | uraziť
+l'elemento | prvok
+la Cina | Čína
+il simbolo | symbol
+il coniglio | králik
+il giocattolo | hračka
+il racconto | poviedka | príbeh
+confuso | zmätený
+la salsa | omáčka
+la dozzina | tucet
+la conferma | potvrdenie
+eccitante | vzrušujúci
+terminare | ukončiť
+tipico | typický
+classico | klasický
+la merce | tovar
+la sofferenza | utrpenie
+il museo | múzeum
+egoista | sebecký
+il volante | volant
+assoluto | absolútny
+il polso | zápästie | aj: pulz
+la parete | stena
+la cameriera | čašníčka | chyžná
+sbarazzarsi | zbaviť sa
+la danza | tanec
+approfittare | využiť
+ribelle | vzbúrený | rebel
+segnare | označiť | aj: skórovať
+moltissimo | veľmi veľa
+la denuncia | trestné oznámenie
+accogliere | privítať
+improvvisamente | zrazu
+il deposito | sklad | aj: vklad
+l'adolescente | tínedžer
+sputare | pľuť
+la battuta | vtip | hláška
+la Germania | Nemecko
+comandare | velieť
+la potenza | moc | sila
+isolare | izolovať
+la preoccupazione | starosť
+annoiarsi | nudiť sa
+la velocità | rýchlosť
+pianificare | plánovať
+la divisione | rozdelenie | oddelenie
+successivo | nasledujúci
+la tassa | daň | poplatok
+il miele | med
+sfruttare | využiť | zneužiť
+progettare | navrhnúť | plánovať
+moderno | moderný
+la folla | dav
+lo stress | stres
+il segretario | tajomník
+scivolare | pošmyknúť sa
+il cognome | priezvisko
+lo schema | schéma
+inquietante | znepokojujúci
+l'abbraccio | objatie
+il polmone | pľúca
+la sabbia | piesok
+la barba | brada | fúzy
+sviluppare | vyvinúť
+la temperatura | teplota
+la testimonianza | svedectvo
+il sintomo | príznak
+attivare | aktivovať
+il capitolo | kapitola
+ideale | ideálny
+extra | navyše
+il trasporto | doprava
+la pesca | rybolov | aj: broskyňa
+somigliare | podobať sa
+estremo | krajný
+tremare | triasť sa
+il bastone | palica
+raccomandare | odporučiť
+il passaporto | pas
+la zuppa | polievka
+anonimo | anonymný
+la corona | koruna
+completare | dokončiť
+internazionale | medzinárodný
+il guanto | rukavica
+il chirurgo | chirurg
+lo chef | šéfkuchár
+lo squalo | žralok
+l'affetto | náklonnosť
+realmente | naozaj
+la confessione | priznanie | spoveď
+appassionato | nadšený
+la spina | tŕň | aj: zástrčka
+la collina | kopec
+l'origine | pôvod
+la sostanza | látka
+tramite | prostredníctvom
+l'espressione | výraz
+la primavera | jar
+avvelenare | otráviť
+la cartella | priečinok | aj: aktovka
+la cultura | kultúra
+la matematica | matematika
+il regista | režisér
+l'estero | zahraničie | all'estero = v zahraničí
+la dimensione | rozmer
+il verme | červ
+il battito | tlkot
+caricare | naložiť | nabiť
+la strategia | stratégia
+degno | hodný | zaslúžiaci si
+quindici | pätnásť
+il fiato | dych
+la miseria | bieda
+l'insetto | hmyz
+il romanzo | román
+nutrire | živiť
+amato | milovaný
+il monte | hora
+l'esistenza | existencia
+opposto | opačný
+la pancia | brucho
+il raccolto | úroda
+la novità | novinka
+sorvegliare | dozerať
+rapido | rýchly
+la dose | dávka
+parcheggiare | parkovať
+sesto | šiesty
+la conclusione | záver
+coperto | zakrytý | aj: zamračený
+la superficie | povrch
+la rovina | skaza | ruina
+il trattamento | liečba | zaobchádzanie
+destinato | určený
+il cameriere | čašník
+cristiano | kresťanský
+ripensare | premyslieť
+l'orgoglio | hrdosť
+la volontà | vôľa
+la scelta | voľba | výber
+il perdente | porazený
+liscio | hladký
+la pulizia | upratovanie
+sereno | jasný | pokojný
+affermare | tvrdiť
+l'esercizio | cvičenie
+l'aula | trieda | posluchár
+il sapore | chuť
+il tessuto | látka | tkanina
+la candela | sviečka
+il veicolo | vozidlo
+l'autorità | úrad | autorita
+tosto | tvrdý | hovorovo
+dopotutto | napokon
+la targa | ŠPZ
+l'email | e-mail
+la caramella | cukrík
+l'infanzia | detstvo
+rilevare | zistiť
+la produzione | výroba
+lo schermo | obrazovka
+il temporale | búrka
+deciso | rozhodný
+posare | položiť
+prevedere | predvídať
+riservare | rezervovať
+il possesso | vlastníctvo
+sfidare | vyzvať
+limitare | obmedziť
+l'Italia | Taliansko
+la vena | žila
+gradire | oceniť | vítať
+cogliere | trhať | zachytiť
+la frutta | ovocie
+apposta | naschvál
+il consulente | poradca
+la fatica | námaha
+volentieri | rád | ochotne
+domandare | pýtať sa
+la felicità | šťastie
+l'album | album
+diffondere | šíriť
+le nozze | svadba
+il vicolo | ulička
+ridare | vrátiť
+concordare | dohodnúť
+attuale | súčasný
+scadere | vypršať
+ridurre | znížiť
+l'unghia | necht
+la cabina | kabína
+incredibilmente | neuveriteľne
+il frutto | plod
+disposto | ochotný
+la condanna | odsúdenie
+vitale | životne dôležitý
+insultare | uraziť
+la villa | vila
+esporre | vystaviť
+il commento | komentár
+riprovare | skúsiť znova
+la bici | bicykel
+divenire | stať sa
+scorrere | plynúť | tiecť
+l'organo | orgán | aj: organ
+il cuscino | vankúš
+la Russia | Rusko
+lo stipendio | plat
+evidente | zjavný
+il burro | maslo
+il fallimento | neúspech | bankrot
+il disagio | nepohodlie
+spiacente | ľútostivý | sono spiacente = je mi ľúto
+impiegare | použiť | aj: zamestnať
+addirittura | dokonca
+scolastico | školský
+doloroso | bolestivý
+lo stivale | čižma
+ragionevole | rozumný
+il calore | teplo | aj: horúčava
+stabile | stabilný
+notevole | pozoruhodný
+la bionda | blondínka
+la mucca | krava
+l'infarto | infarkt
+infelice | nešťastný
+entusiasta | nadšený
+il carattere | povaha
+la licenza | licencia | povolenie
+il tumore | nádor
+la pazzia | šialenstvo
+onorare | ctiť
+interpretare | interpretovať | hrať (rolu)
+isolato | izolovaný
+l'aumento | zvýšenie
+la plastica | plast
+l'istituto | ústav
+il Giappone | Japonsko
+conquistare | dobyť
+alimentare | potravinový | aj: živiť
+la compagna | spoločníčka | partnerka
+addestrare | vycvičiť
+il ministero | ministerstvo
+il coma | kóma
+l'atmosfera | atmosféra
+patetico | úbohý
+stupire | ohromiť
+testare | testovať
+distrarre | rozptýliť
+sensibile | citlivý
+la cravatta | kravata
+la patente | vodičský preukaz
+notturno | nočný
+spiare | špehovať
+favoloso | báječný
+invisibile | neviditeľný
+la sete | smäd
+il pagamento | platba
+rimediare | napraviť
+lo sviluppo | rozvoj | vývoj
+il comitato | výbor
+la collezione | zbierka
+l'anniversario | výročie
+l'infermiere | ošetrovateľ
+la trasmissione | vysielanie
+detestare | neznášať
+lo squillo | zazvonenie
+il pacchetto | balíček
+l'atteggiamento | postoj
+il ritmo | rytmus
+il nervo | nerv
+il sedile | sedadlo
+romano | rímsky
+sacrificare | obetovať
+l'avviso | oznámenie
+la considerazione | úvaha
+l'applauso | potlesk
+l'insalata | šalát
+il lavoratore | pracovník
+il banco | lavica | pult
+il volontario | dobrovoľník
+solare | slnečný
+programmare | programovať | plánovať
+il tiro | hod | výstrel
+lo shock | šok
+la tuta | tepláky | kombinéza
+il lunedì | pondelok
+la bandiera | vlajka
+la cassaforte | trezor
+l'identità | totožnosť
+il consigliere | poradca
+biologico | biologický | aj: bio
+separato | oddelený
+la segretaria | sekretárka
+estraneo | cudzí
+trenta | tridsať
+percepire | vnímať
+l'emorragia | krvácanie
+la qualità | kvalita
+la capacità | schopnosť
+la ricompensa | odmena
+la ricetta | recept
+l'infezione | infekcia
+l'accento | prízvuk
+l'attrezzatura | vybavenie
+la religione | náboženstvo
+il trasferimento | presun | prevod
+posteriore | zadný
+estrarre | vytiahnuť
+la tensione | napätie
+la cortesia | zdvorilosť | per cortesia = prosím
+il contadino | roľník
+il liquido | tekutina
+riunire | zhromaždiť
+diversamente | inak
+la confusione | zmätok
+il linguaggio | jazyk | reč
+la cicatrice | jazva
+ossessionato | posadnutý
+la riga | riadok | čiara
+ragionare | uvažovať
+sportivo | športový
+settembre | september
+il sostegno | podpora
+l'impatto | dopad
+la cugina | sesternica
+la lama | čepeľ
+la difficoltà | ťažkosť
+l'unione | únia
+profondamente | hlboko
+operativo | operačný
+il cimitero | cintorín
+il caos | chaos
+silenzioso | tichý
+intervenire | zasiahnuť
+incrociare | skrížiť
+l'impianto | zariadenie
+fondamentale | zásadný
+abituato | zvyknutý
+l'industria | priemysel
+greco | grécky | aj: gréčtina
+la goccia | kvapka
+sciogliere | rozpustiť
+il saluto | pozdrav
+il seme | semeno
+religioso | náboženský
+la chitarra | gitara
+la medaglia | medaila
+leccare | lízať
+la violazione | porušenie
+la cantina | pivnica
+il frigo | chladnička
+agitato | rozrušený
+udire | počuť
+la collana | náhrdelník
+la connessione | spojenie
+danneggiare | poškodiť
+la rottura | rozchod | zlom
+la segreteria | sekretariát | aj: odkazovač
+l'ambasciatore | veľvyslanec
+elementare | základný
+continuamente | neustále
+la cenere | popol
+la capitale | hlavné mesto
+proibire | zakázať
+il metallo | kov
+il massaggio | masáž
+la tigre | tiger
+il bacio | bozk
+la cauzione | kaucia | záloha
+fotografare | fotografovať
+indipendente | nezávislý
+cascare | spadnúť
+l'sms | SMS
+l'armadietto | skrinka
+il cantante | spevák
+insolito | nezvyčajný
+l'ago | ihla
+congelare | zmraziť
+l'investimento | investícia
+vivente | žijúci
+la tata | opatrovateľka
+l'ingegnere | inžinier
+il mestiere | remeslo
+attentamente | pozorne
+radunare | zhromaždiť
+la rivoluzione | revolúcia
+quinto | piaty
+intenso | intenzívny
+l'osservazione | pozorovanie
+invecchiare | starnúť
+digitale | digitálny
+schiantarsi | naraziť
+sconvolgere | otriasť
+la nuvola | oblak
+la piazza | námestie
+l'immaginazione | predstavivosť
+la promozione | povýšenie | aj: akcia
+la norma | norma
+sordo | hluchý
+legittimo | oprávnený
+il cortile | dvor
+incasinare | pokaziť | hovorovo
+l'ansia | úzkosť
+l'assistenza | pomoc | služba
+l'insegna | vývesný štít
+irlandese | írsky
+lo scontro | zrážka
+la Spagna | Španielsko
+l'associazione | združenie
+la foglia | list | na strome
+coordinare | koordinovať
+l'avversario | súper
+acceso | zapnutý
+normalmente | normálne
+l'interrogatorio | výsluch
+il manuale | príručka
+regolare | pravidelný
+ubriacarsi | opiť sa
+il marchio | značka
+annunciare | oznámiť
+altrove | inde
+il letto | posteľ
+la somma | súčet | suma
+altrettanto | rovnako
+campeggiare | kempovať
+la materia | látka | aj: predmet (v škole)
+teso | napätý
+schiacciare | rozdrviť
+l'euro | euro
+l'autorizzazione | povolenie
+la certezza | istota
+lo stadio | štadión
+comparire | objaviť sa
+la freccia | šípka | aj: smerovka
+ritardare | meškať | oneskoriť
+il vaso | váza
+sebbene | hoci
+ripagare | splatiť
+divino | božský
+la menzogna | lož
+bagnare | namočiť
+l'educazione | výchova
+emozionare | dojať
+la campana | zvon
+la frequenza | frekvencia
+scatenare | rozpútať
+il profitto | zisk
+eccetto | okrem
+timido | hanblivý
+il toro | býk
+la debolezza | slabosť
+la presentazione | prezentácia
+l'asciugamano | uterák
+il gemello | dvojča
+il compromesso | kompromis
+il foglio | hárok | list papiera
+la distruzione | zničenie
+fotografico | fotografický
+l'impulso | impulz
+determinare | určiť
+secco | suchý
+diviso | rozdelený
+l'appello | výzva | aj: odvolanie
+cavalcare | jazdiť | na koni
+l'hamburger | hamburger
+la bicicletta | bicykel
+il risparmio | úspora
+siccome | keďže
+la comunità | komunita
+l'operaio | robotník
+l'apertura | otvorenie
+la beneficenza | dobročinnosť
+l'impiegato | úradník | zamestnanec
+l'autore | autor
+il conflitto | konflikt
+l'alloggio | ubytovanie
+affondare | potopiť sa
+la galleria | galéria | aj: tunel
+modificare | upraviť
+citare | citovať
+il freno | brzda
+il mezzogiorno | poludnie
+storico | historický
+privo | bez | zbavený
+appendere | zavesiť
+l'abitante | obyvateľ
+cattolico | katolícky
+consapevole | vedomý si
+ciascuno | každý
+la richiesta | žiadosť
+particolarmente | najmä
+l'allenatore | tréner
+ulteriore | ďalší
+la lettura | čítanie
+l'asilo | škôlka | aj: azyl
+imbrogliare | podvádzať
+consigliare | poradiť | odporučiť
+vietare | zakázať
+ispirare | inšpirovať
+l'avvertimento | varovanie
+il microfono | mikrofón
+la sede | sídlo
+la favola | rozprávka
+il cassetto | zásuvka | v nábytku
+la pubblicità | reklama
+il rappresentante | zástupca
+l'ostacolo | prekážka
+il record | rekord
+il lusso | luxus
+la sfortuna | smola
+versare | naliať | aj: vložiť (peniaze)
+la quota | podiel | aj: nadmorská výška
+l'eccezione | výnimka
+affittare | prenajať
+celebrare | oslavovať
+l'appetito | chuť do jedla
+la prospettiva | perspektíva | vyhliadka
+il cristallo | kryštál
+l'economia | ekonomika
+accedere | prihlásiť sa | mať prístup
+la cronaca | kronika | správy
+ammalarsi | ochorieť
+rischioso | riskantný
+l'acciaio | oceľ
+l'amministrazione | správa | vedenie
+il pompiere | hasič
+la bistecca | steak
+il testo | text
+il suolo | pôda
+la critica | kritika
+bentornato | vitaj späť
+lo scandalo | škandál
+il sentiero | chodník | v prírode
+l'assenza | neprítomnosť
+immediato | okamžitý
+il principio | princíp | aj: začiatok
+la pecora | ovca
+la gravidanza | tehotenstvo
+piegare | ohnúť | poskladať
+l'ape | včela
+pescare | chytať ryby
+duramente | tvrdo
+aggressivo | agresívny
+immobiliare | realitný
+agitare | zatriasť | rozrušiť
+esercitare | vykonávať | cvičiť
+infastidire | obťažovať
+il marinaio | námorník
+la zampa | labka
+fraintendere | nepochopiť
+il sollievo | úľava
+ereditare | zdediť
+il secchio | vedro
+differente | odlišný
+la multa | pokuta
+il fidanzamento | zasnúbenie
+iniziale | počiatočný
+il difetto | chyba | vada
+valutare | zhodnotiť
+spuntare | objaviť sa
+il bottone | gombík
+il circolo | krúžok | klub
+il cavo | kábel
+temporaneo | dočasný
+la descrizione | opis
+maturo | zrelý
+il calcolo | výpočet
+accelerare | zrýchliť
+il concetto | pojem | koncept
+il salvatore | záchranca
+la laurea | vysokoškolský diplom
+specifico | konkrétny
+pranzare | obedovať
+puzzare | smrdieť
+pallido | bledý
+giustificare | ospravedlniť
+la truffa | podvod
+alcolico | alkoholický
+educare | vychovávať
+l'ambasciata | veľvyslanectvo
+il volume | hlasitosť | aj: objem
+comunista | komunistický
+il terrore | hrôza
+il barista | barman
+creativo | tvorivý
+finanziario | finančný
+l'attrezzo | náradie
+promuovere | povýšiť | propagovať
+il campanello | zvonček
+la ciambella | šiška | donut
+la pompa | pumpa
+terribilmente | strašne
+pesare | vážiť
+la maglia | tričko | sveter
+musicale | hudobný
+lo sposo | ženích
+il tacchino | morka
+solido | pevný
+la popolazione | obyvateľstvo
+la tristezza | smútok
+il brivido | zimomriavky
+il lenzuolo | plachta | posteľná
+la curva | zákruta
+l'abuso | zneužitie
+l'umanità | ľudstvo
+localizzare | lokalizovať
+la bimba | dievčatko
+francamente | úprimne
+il fagiolo | fazuľa
+vulnerabile | zraniteľný
+l'accademia | akadémia
+infine | nakoniec
+umiliare | ponížiť
+la studentessa | študentka
+il ragno | pavúk
+il coro | zbor
+il venditore | predajca
+l'acquisto | nákup
+l'illusione | ilúzia
+medio | stredný | priemerný
+acquistare | kúpiť
+negoziare | vyjednávať
+forzare | prinútiť | vylomiť
+maleducato | nevychovaný
+avviare | spustiť
+l'obbligo | povinnosť
+obbedire | poslúchnuť
+l'intelligenza | inteligencia
+il centimetro | centimeter
+soffocare | dusiť sa
+la noia | nuda
+svolgere | vykonávať
+elettronico | elektronický
+ingenuo | naivný
+stancarsi | unaviť sa
+la costruzione | stavba
+la gita | výlet
+furioso | zúrivý
+la combinazione | kombinácia
+amichevole | priateľský
+la serratura | zámka
+l'amministratore | správca
+britannico | britský
+razzista | rasista
+inferiore | nižší
+il pulsante | tlačidlo
+azzurro | blankytný | modrý
+fastidioso | otravný
+il musicista | hudobník
+i baffi | fúzy
+leale | verný
+la gallina | sliepka
+la dieta | diéta
+l'etichetta | štítok
+autentico | pravý | autentický
+la fetta | plátok
+prudente | opatrný
+l'autostrada | diaľnica
+il beneficio | prínos
+accontentarsi | uspokojiť sa
+il fulmine | blesk
+il muscolo | sval
+il petrolio | ropa
+il dramma | dráma
+la sentenza | rozsudok
+la stufa | kachle
+solitario | osamelý
+estivo | letný
+l'individuo | jednotlivec
+lo zoo | zoo
+l'elenco | zoznam
+l'orrore | hrôza
+la logica | logika
+tragico | tragický
+sorprendente | prekvapivý
+il riferimento | odkaz | referencia
+sottile | tenký | jemný
+lo psichiatra | psychiater
+segnalare | nahlásiť | upozorniť
+la copertina | obal | knihy
+il lutto | smútok
+il notiziario | správy | v TV
+il cocktail | koktail
+l'elefante | slon
+protetto | chránený
+presso | pri | u
+arabo | arabský | aj: arabčina
+chiacchierare | rozprávať sa
+la manica | rukáv
+dovunque | kdekoľvek
+l'equilibrio | rovnováha
+il fungo | huba
+l'abilità | zručnosť
+spogliarsi | vyzliecť sa
+il pub | krčma | pub
+pacifico | pokojný
+il torneo | turnaj
+l'umorismo | humor
+il meccanico | mechanik
+la chiusura | zatvorenie
+dimettersi | odstúpiť | z funkcie
+il bagagliaio | kufor auta
+sottovalutare | podceniť
+scuro | tmavý
+maschile | mužský
+incapace | neschopný
+la scheda | karta | formulár
+il salotto | obývačka
+il senzatetto | bezdomovec
+compreso | vrátane
+la caviglia | členok
+la collaborazione | spolupráca
+il festival | festival
+luminoso | svetlý | žiarivý
+la ballerina | baletka | tanečnica
+scaldare | zohriať
+effettuare | vykonať
+la commedia | komédia
+la compassione | súcit
+seguente | nasledujúci
+la formazione | vzdelávanie | aj: zostava
+la garanzia | záruka
+televisivo | televízny
+affidabile | spoľahlivý
+allergico | alergický
+la costola | rebro
+complimentarsi | gratulovať
+la repubblica | republika
+la valigetta | kufrík
+il disordine | neporiadok
+tossico | toxický
+il casco | prilba
+vago | neurčitý
+l'importo | suma
+morbido | mäkký
+arrogante | arogantný
+la giungla | džungľa
+il diploma | diplom | aj: maturita
+il consenso | súhlas
+pretendere | požadovať
+respingere | odmietnuť
+il provino | konkurz
+adottare | adoptovať
+il sasso | kameň
+confidare | zveriť sa
+recentemente | nedávno
+incoraggiare | povzbudiť
+noleggiare | prenajať | požičať
+i jeans | džínsy
+la recita | divadelné predstavenie
+sanitario | zdravotný
+il campionato | majstrovstvá | liga
+il turista | turista
+la salsiccia | klobása
+la perfezione | dokonalosť
+il soggiorno | pobyt | aj: obývačka
+il carburante | palivo
+deluso | sklamaný
+il dolcetto | sladkosť | koláčik
+bollente | vriaci
+il privilegio | výsada
+ricostruire | obnoviť
+distante | vzdialený
+esausto | vyčerpaný
+la sorpresa | prekvapenie
+il sacchetto | vrecko | taška
+fortunatamente | našťastie
+costante | stály
+poiché | pretože
+la biancheria | bielizeň
+occidentale | západný
+distinguere | rozlíšiť
+rapidamente | rýchlo
+spirituale | duchovný
+la regione | región
+turco | turecký | aj: turečtina
+il flusso | tok
+rigido | prísny | tuhý
+occorrere | byť potrebné
+riservato | rezervovaný | uzavretý
+il pisello | hrášok
+interferire | zasahovať
+la mensa | jedáleň
+la maestra | učiteľka
+sdraiarsi | ľahnúť si
+l'ispirazione | inšpirácia
+la chirurgia | chirurgia
+l'atleta | atlét
+il pallone | lopta
+l'espresso | espresso
+lo shopping | nakupovanie
+il litro | liter
+fragile | krehký
+evidentemente | očividne
+l'indizio | stopa | indícia
+scortese | nezdvorilý
+il riconoscimento | uznanie
+illuminare | osvetliť
+fischiare | pískať
+svanire | zmiznúť
+tremendo | strašný
+le condoglianze | sústrasť
+il tacco | podpätok
+l'aspettativa | očakávanie
+la cioccolata | horúca čokoláda
+la tonnellata | tona
+stampare | tlačiť
+ansioso | úzkostlivý
+dispiaciuto | ľútostivý | je mu ľúto
+la lavanderia | práčovňa
+convivere | žiť spolu
+la decina | desiatka
+pronunciare | vysloviť
+il prato | lúka | trávnik
+la nausea | nevoľnosť
+consentire | dovoliť
+il reggiseno | podprsenka
+la competizione | súťaž
+la routine | rutina
+la sequenza | postupnosť
+il suggerimento | návrh | tip
+il commercio | obchod
+l'orfano | sirota
+consumare | spotrebovať
+asiatico | ázijský
+efficace | účinný
+graffiare | škrabať
+il vigile | mestský policajt
+severo | prísny
+svuotare | vyprázdniť
+europeo | európsky
+l'autunno | jeseň
+la suora | mníška
+la barriera | bariéra
+la depressione | depresia
+la ricchezza | bohatstvo
+il fumetto | komiks
+nuovamente | znova
+il tennis | tenis
+la formula | vzorec
+la disgrazia | nešťastie
+leggermente | mierne
+la dipendenza | závislosť
+precipitare | spadnúť
+improbabile | nepravdepodobný
+il tasso | sadzba | miera
+il nodo | uzol
+affamato | hladný
+la lesione | zranenie
+il critico | kritik
+la capra | koza
+il mento | brada | časť tváre
+l'editore | vydavateľ
+la corruzione | korupcia
+decente | slušný
+partorire | rodiť
+l'atterraggio | pristátie
+menzionare | spomenúť
+fisicamente | fyzicky
+complicare | skomplikovať
+sotterraneo | podzemný
+emozionante | dojemný | vzrušujúci
+l'oliva | oliva
+il poeta | básnik
+umile | skromný
+numeroso | početný
+frenare | brzdiť
+generare | vytvárať
+la professione | povolanie
+il visitatore | návštevník
+piccante | pikantný | pálivý
+la fama | sláva
+l'aggiornamento | aktualizácia
+il salvataggio | záchrana
+comico | komický
+concreto | konkrétny
+l'anatra | kačica
+la gentilezza | láskavosť
+il paraggio | okolie | nei paraggi = nablízku
+la tartaruga | korytnačka
+la balena | veľryba
+convincente | presvedčivý
+la quantità | množstvo
+consultare | poradiť sa
+il cartone | kartón | aj: kreslený film
+la diagnosi | diagnóza
+il sigaro | cigara
+rimpiangere | ľutovať
+compilare | vyplniť
+la saggezza | múdrosť
+l'approvazione | schválenie
+disattivare | vypnúť | deaktivovať
+il morso | uhryznutie
+il rame | meď
+la bolletta | účet | za energie
+il neonato | novorodenec
+esaurire | vyčerpať
+quotidiano | každodenný | aj: denník
+la categoria | kategória
+postale | poštový
+il fattore | faktor
+riattaccare | zavesiť | telefón
+la cittadina | mestečko
+il pianoforte | klavír
+la scrittura | písmo | písanie
+la farfalla | motýľ
+drammatico | dramatický
+il pannolino | plienka
+la protesta | protest
+la delusione | sklamanie
+permanente | trvalý
+l'assegno | šek
+il soprannome | prezývka
+soddisfatto | spokojný
+finanziare | financovať
+lo straccio | handra
+la frontiera | hranica
+il barattolo | pohár | zaváraninový
+il curriculum | životopis
+il budget | rozpočet
+adattare | prispôsobiť
+la dimostrazione | ukážka
+il martedì | utorok
+il mercoledì | streda
+il giovedì | štvrtok
+gennaio | január
+febbraio | február
+marzo | marec
+aprile | apríl
+maggio | máj
+giugno | jún
+luglio | júl
+agosto | august
+ottobre | október
+novembre | november
+dicembre | december
+undici | jedenásť
+tredici | trinásť
+quattordici | štrnásť
+sedici | šestnásť
+diciassette | sedemnásť
+diciotto | osemnásť
+diciannove | devätnásť
+venti | dvadsať
+quaranta | štyridsať
+cinquanta | päťdesiat
+sessanta | šesťdesiat
+settanta | sedemdesiat
+ottanta | osemdesiat
+novanta | deväťdesiat
+il pomodoro | paradajka
+la cipolla | cibuľa
+l'aglio | cesnak
+la carota | mrkva
+la pera | hruška
+l'arancia | pomaranč
+l'uva | hrozno
+il limone | citrón
+la fragola | jahoda
+la banana | banán
+il riso | ryža
+la pasta | cestoviny
+il pollo | kura | kuracie mäso
+il manzo | hovädzie mäso
+il prosciutto | šunka
+il gelato | zmrzlina
+la torta | torta | koláč
+arancione | oranžový
+grigio | sivý
+marrone | hnedý
+viola | fialový
+il cappotto | kabát
+la gonna | sukňa
+il maglione | sveter
+il calzino | ponožka
+l'ombrello | dáždnik
+la lavatrice | práčka
+il forno | rúra | na pečenie
+la lampada | lampa
+la farmacia | lekáreň
+il supermercato | supermarket
+la panetteria | pekáreň
+la posta | pošta
+la fermata | zastávka
+il binario | nástupište | koľaj
+il semaforo | semafor
+l'incrocio | križovatka
+il marciapiede | chodník
+la password | heslo
+il caricabatterie | nabíjačka
+la tastiera | klávesnica
+la stampante | tlačiareň
+l'app | aplikácia
+nuvoloso | zamračený
+la nebbia | hmla
+umido | vlhký
+il suocero | svokor
+la suocera | svokra
+il cognato | švagor
+lo zaino | ruksak
+lo scontrino | bloček | pokladničný doklad
+lo sconto | zľava
+la prenotazione | rezervácia
+il cucchiaio | lyžica
+la forchetta | vidlička
+il tovagliolo | servítka
+il menù | jedálny lístok
+il bancomat | bankomat
+il francobollo | známka | poštová
+il modulo | formulár
+la carta d'identità | občiansky preukaz
+il dentista | zubár
+il mal di testa | bolesť hlavy
+la tosse | kašeľ
+il raffreddore | nádcha
+il pepe | korenie | čierne
+l'aceto | ocot
+la verdura | zelenina
+il tram | električka
+la metropolitana | metro
+il porto | prístav
+la nipote | vnučka | aj: neter
+il genero | zať
+la nuora | nevesta | synova manželka
+lo spuntino | desiata | ľahké jedlo
+l'antipasto | predjedlo
+il contorno | príloha
+la pizzeria | pizzeria
+la trattoria | reštaurácia | rodinná
+il cuoco | kuchár
+la mancia | sprepitné
+la pentola | hrniec
+la padella | panvica
+il congelatore | mraznička
+la lavastoviglie | umývačka riadu
+il balcone | balkón
+il riscaldamento | kúrenie
+le scale | schody
+lo scaffale | polica
+il soffitto | strop
+l'idraulico | inštalatér
+il parrucchiere | kaderník
+il camerino | kabínka | skúšobná
+il costume da bagno | plavky
+le scarpe da ginnastica | tenisky
+gli occhiali da sole | slnečné okuliare
+i pantaloncini | kraťasy
+la sciarpa | šál
+l'orecchino | náušnica
+il portatile | notebook
+il pigiama | pyžamo
+il sandalo | sandál
+il materasso | matrac
+il vassoio | podnos
+il tostapane | hriankovač
+la scopa | metla
+l'aspirapolvere | vysávač
+la raccolta differenziata | triedenie odpadu

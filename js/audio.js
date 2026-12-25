@@ -15,6 +15,8 @@ const AZURE_VOICES = {
   'fr-FR': ['fr-FR-DeniseNeural', 'fr-FR-HenriNeural', 'fr-FR-VivienneMultilingualNeural'],
   'ar-AE': ['ar-AE-FatimaNeural', 'ar-AE-HamdanNeural', 'ar-SA-ZariyahNeural'],
   'ru-RU': ['ru-RU-SvetlanaNeural', 'ru-RU-DmitryNeural'],
+  'en-GB': ['en-GB-HollieNeural', 'en-GB-OliverNeural'],
+  'it-IT': ['it-IT-IsabellaNeural', 'it-IT-DiegoNeural'],
   'ar-EG': ['ar-EG-SalmaNeural', 'ar-EG-ShakirNeural'],
   'sk-SK': ['sk-SK-ViktoriaNeural'],
 };
